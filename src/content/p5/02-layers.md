@@ -1,7 +1,7 @@
 ## Layer 3. Put the tastiest plants where you walk
 
-- **A daffodil ring around planters T and R.** Plant daffodils every 15 cm along the border, 10–15 cm deep. Mice, voles and squirrels leave daffodils and alliums alone because they are toxic, so these bulbs act as a living fence. Alliums are the same.
-- **Sweet peas (planters S1 and S2) at the north end of the main path,** so the path leads straight to them and damage is noticed in days.
+- **Daffodil rows round the sweet-pea planter, the peony, and planters T and R.** Planted every 15 cm along the border, 10–15 cm deep — all four rows are now in the ground. Twenty alliums stand with them: five in planter T, five in the strip between T and R, five round the peony. Mice, voles and squirrels leave daffodils and alliums alone because they are toxic, so these bulbs act as a living fence. Alliums are the same.
+- **Sweet peas in the north planter,** in the strip you walk past on the way in, with the daffodil row round it, so damage is noticed in days.
 - **Keep beds apart** with short, mown paths so rodents must cross open ground to reach them.
 
 ## Layer 4. Monitor and trap

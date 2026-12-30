@@ -5,7 +5,9 @@ Built from the "Stems on 30 May" line of each plant card. The **card estimate** 
 
 ## Sense check
 
-**The totals are large:** about 1,570 stems on the card estimates and about 880 cautious, from roughly 12.5 m² of annuals, 3.2 m² of planters for bulbs and corms, and the sweet pea planters. They are stems cuttable on 30 May, not a season total. The card figures look generous for annuals, so treat the cautious total as the working number.
+**The totals are large:** about 1,570 stems on the card estimates and about 880 cautious, from roughly 12.5 m² of annuals, 3.2 m² of planters for bulbs and corms, and the sweet pea planter. They are stems cuttable on 30 May, not a season total. The card figures look generous for annuals, so treat the cautious total as the working number.
+
+**New since the first plan:** the peony (1 bloom, plus buds from 20 May), the two tellima (about 2 spires each), and the alliums up to 20 bulbs in all. The genistas, skimmia and hebe give foliage, not May stems; they flower before or after the wedding.
 
 **Late starters:** clarkia and larkspur only begin about 25 May, and Bridal Silk poppy is borderline. They could give far fewer than the card figures if spring is cool.
 
@@ -18,6 +20,6 @@ Built from the "Stems on 30 May" line of each plant card. The **card estimate** 
 
 **Eucalyptus foliage** is planted out 15 to 20 May but wanted from 25 May. Cut it lightly or buy larger plants.
 
-**Not forecast:** scabiosa, Didiscus, Iceland poppies, clary sage, Achillea and Lunaria (all gambles or later), lemon bergamot foliage and mint (no plant count).
+**Not forecast:** scabiosa, Didiscus, Iceland poppies, clary sage, Achillea and Lunaria (all gambles or later), lemon bergamot foliage and mint (no plant count). The gladiolus, Greek iris, snapdragons, Stox stocks, statice Suworowii and the Spring Sunshine sweet pea seed are June-onward flowers and do not count towards 30 May either.
 
 **What is missing:** how many stems the wedding needs. Tell me the list (bouquets, buttonholes, table arrangements, anything else) and I will compare it with these figures by colour and by date.

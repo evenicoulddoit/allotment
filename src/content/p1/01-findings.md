@@ -2,7 +2,7 @@
 
 2. **Five plants on your wedding list cannot realistically flower by 30 May** from seed sown now: scabiosa, Didiscus, Achillea, clary sage and Lunaria. They are marked **Not in time.** in [Part 2](#/p2/wedding), each with a fix — buy plants, use foliage, or save for a later event. Two more, the Iceland poppies, are gambles (**Gamble.**): sow them now anyway, but expect 0 to 1 stem per plant on the day. 'Bridal Silk' poppy is borderline (**Borderline.**).
 
-3. **Several crops need warmth your unheated cold frame cannot give,** however many trays it holds. Tomatoes, peppers, onions, basil, Didiscus, eucalyptus, scabiosa (main sowing), rudbeckia, statice, lemon bergamot, lavender and helichrysum need a heated propagator or warm windowsill at home for germination.
+3. **Several crops need warmth your unheated cold frame cannot give,** however many trays it holds. Tomatoes, peppers, onions, basil, Didiscus, eucalyptus, scabiosa (main sowing), rudbeckia, statice, lemon bergamot, lavender, helichrysum and the new snapdragon seed need a heated propagator or warm windowsill at home for germination.
 
 4. **Rodents are the number-one threat to your wedding.** Bulbs, corms and sweet pea seed are what mice, voles and squirrels dig up first. [Part 5](#/p5/threats) is a full defence plan, built into the layout.
 
@@ -13,3 +13,5 @@
 7. **Your cold frame holds about 18 trays, and it is nearly full by 10 March** (17.5 of 18). It runs on a schedule: the [tray ledger](#/p3/cold-frame) shows what occupies it and when, and what to drop first if it overflows.
 
 8. **Back-up plans are built in.** Every wedding flower has a second batch, a later sowing, or a cold-store trick so that no single failure empties the buckets.
+
+9. **Ten new plants and a packet of new seed arrived after the plan was drawn.** They are in [Part 2](#/p2/wedding) and on the [plot](#/p4/layout). Five are already in the ground: two genistas, a hydrangea, a peony and four geums. Three are still in the cold frame: skimmia ×3, hebe ×3 and tellima ×2. Two are still to come: gladiolus ×6 and Greek iris ×6. The new seed (snapdragons, stock Stox, clary sage, statice Suworowii and three Spring Sunshine sweet peas) flowers from June, so it fills the gap after the wedding.

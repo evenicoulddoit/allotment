@@ -10,7 +10,7 @@
 | Tomato 'Toddler' | Seed | Tender perennial, grown as annual | No | Jul–Oct |
 | Pepper, sweet hybrid | Seed | Tender perennial, grown as annual | No | Aug–Oct |
 | Pepper 'Snackbite' mixed | Seed | Tender perennial, grown as annual | No | Aug–Oct |
-| Strawberry 'Fenella' | Plant (March) | Perennial | Yes | Jun–Jul (full crop from 2028) |
+| Strawberry 'Fenella' | 1 plant (March) | Perennial | Yes | Jun–Jul (a handful in 2027; full crop from 2028) |
 
 ## Herbs
 

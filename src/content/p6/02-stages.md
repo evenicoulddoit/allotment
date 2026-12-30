@@ -15,3 +15,10 @@
 | Thlaspi | Flowers or green seed discs | None | 5–7 days | 7–10 days |
 | Eucalyptus | Any time | Strip lower leaves, split woody ends | 1–2 weeks | 2+ weeks |
 | Daffodil | Gooseneck stage | Stand alone in water for 12–24 h first: sap harms other flowers | 3–4 days | 4–7 days |
+| Peony 'Peach-a-Licious' | Coloured bud, one showing colour (from 20 May) | Cut in the cool part of the day; handle the stem, not the bloom | 2–3 days | 5–7 days |
+| Tellima | Half the florets open | Cut, strip lower leaves, condition overnight | 3–5 days | 5–7 days |
+| Gladiolus | Lowest 2–3 buds open, rest in bud | Cut, condition 12 hours in cool water | 2–3 days | 4–7 days |
+| Iris 'Dreaming Green' | First bud opening, in the morning | Cut, condition in cool water; do not bruise | 2–3 days | 4–7 days |
+| Snapdragon | Lowest 4–5 florets open | Cut, condition in cool water; handle gently | 2–3 days | 6–8 days |
+| Stocks 'Stox' | One-third to half the spike open | Strip lower leaves, change the water daily | 5–7 days | 7–10 days |
+| Clary sage 'White Swan' | When the bracts colour | Cut long, condition in water | 2–3 days | 7–10 days |

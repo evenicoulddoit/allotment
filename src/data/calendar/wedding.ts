@@ -234,9 +234,9 @@ export const WEDDING: ChartPlant[] = [
   {
     id: 'geum',
     name: "Geum Cosmopolitan",
-    note: "5 plants in 1 L pots",
+    note: "4 plants (9 cm pots), already in the shrub bed",
     spans: [
-      { job: 'plantout', from: '10-29', to: '11-15' },
+      { job: 'plantout', from: '10-29', to: '11-15', note: "already in the ground" },
       { job: 'harvest', from: '05-20', to: '07-15' },
     ],
   },

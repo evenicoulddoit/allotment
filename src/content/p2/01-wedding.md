@@ -10,7 +10,9 @@
 | Ranunculus 'Amandine Pastel Pink' ×25 | Corm | Tender perennial | Yes* | **On track** both batches |
 | Ranunculus pink ×50 | Corm | Tender perennial | Yes* | **On track** both batches |
 | Ranunculus asiaticus ×1 | Corm | Tender perennial | Yes* | **On track** |
-| Allium (variety?) | Bulb | Perennial | Yes | **On track** if a late variety |
+| Allium ×10 (sherberty type) | Bulb | Perennial | Yes | **On track** if a late variety |
+| Peony 'Peach-a-Licious' | Plant (already in) | Herbaceous perennial | Yes | **Borderline** year one: one bloom, buds for the vase from 20 May |
+| Tellima grandiflora ×2 | Plant (in the frame) | Semi-evergreen perennial | Yes | **On track** from mid-May |
 | Stock 'Antique Rose' ✓ | Seed | Half-hardy annual | No | **On track** sow now + Feb backup |
 | Stock 'Champagne' ✓ | Seed | Half-hardy annual | No | **On track** sow now + Feb backup |
 | Stock 'White' ✓ | Seed | Half-hardy annual | No | **On track** sow now + Feb backup |
@@ -32,5 +34,12 @@
 | Clary sage | Seed | Biennial (or annual, depending on species) | Yes/No | **Not in time** see card |
 | Lemon bergamot | Seed | Annual/short-lived perennial | No | **Borderline** foliage only |
 | Lunaria 'Fine Mixed' | Seed | Biennial | No | **Not in time** flowers spring 2028 |
-| Geum 'Cosmopolitan' ×5 (1 L pots) | Plant | Perennial | Yes | **On track** |
+| Geum 'Cosmopolitan' ×4 (9 cm pots, already in) | Plant | Perennial | Yes | **On track** |
+| Gladiolus byzantinus 'White' ×6 | Corm (coming) | Perennial | Yes | **Borderline**: June, not May |
+| Iris 'Dreaming Green' ×6 | Rhizome (coming) | Perennial | Yes | **Borderline**: late May at best, usually June |
+| Salvia viridis 'White Swan' | Seed (new packet) | Hardy annual | No | **Borderline**: bracts from late June |
+| Sweet pea 'Spring Sunshine' Lt Blue, Champagne, Nancy | Seed (new packet) | Hardy annual | No | **Borderline**: June onward |
+| Snapdragon 'Snapstar' White, Pink F1 | Seed (new packet) | Half-hardy annual | No | **Borderline**: from June |
+| Stock 'Stox' Champagne, Rose Pink | Seed (new packet) | Half-hardy annual | No | **Borderline**: from June |
+| Statice 'Suworowii' Lilac | Seed (new packet) | Half-hardy annual | No | **Not in time**: August, for drying |
 | "Phenomena … the brick" | ? | ? | ? | **Unknown** |

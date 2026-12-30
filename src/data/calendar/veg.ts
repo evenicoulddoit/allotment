@@ -85,10 +85,10 @@ export const VEG: ChartPlant[] = [
   {
     id: 'strawberry',
     name: "Strawberry Fenella",
-    note: "20 plants arrive in March",
+    note: "1 plant arrives in March",
     spans: [
-      { job: 'plantout', from: '03-01', to: '03-31' },
-      { job: 'harvest', from: '06-01', to: '07-31', note: "small crop in year 1" },
+      { job: 'plantout', from: '03-01', to: '03-31', note: "one plant — pot it, then runners" },
+      { job: 'harvest', from: '06-01', to: '07-31', note: "a handful in year 1" },
     ],
   },
 ]

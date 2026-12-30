@@ -9,10 +9,139 @@ export const OTHER: ChartPlant[] = [
   {
     id: 'daffodils',
     name: "Daffodils",
-    note: "rodent ring round T and R",
+    note: "rows round sweet peas, peony, T and R",
     spans: [
-      { job: 'plantout', from: '10-29', to: '11-15' },
+      { job: 'plantout', from: '10-29', to: '11-15', note: "all planted — four rows at 15 cm" },
       { job: 'harvest', from: '03-01', to: '04-30', note: "stand alone in water first" },
+    ],
+  },
+  {
+    id: 'peony',
+    name: "Peony 'Peach-a-Licious'",
+    note: "bed 1, ring of alliums and daffodils",
+    spans: [
+      { job: 'plantout', from: '10-29', to: '11-15', note: "already planted — do not move" },
+      { job: 'harvest', from: '05-01', to: '06-15', note: "earliest cut 20 May, after the ants" },
+    ],
+  },
+  {
+    id: 'genista',
+    name: "Genista ×2 (1 l)",
+    note: "bed 3, west edge",
+    spans: [
+      { job: 'plantout', from: '10-29', to: '11-15', note: "already in the ground" },
+      { job: 'harvest', from: '05-01', to: '06-15', note: "sprays for cutting" },
+    ],
+  },
+  {
+    id: 'hydrangea',
+    name: "Hydrangea (1 l)",
+    note: "bed 3, west edge",
+    spans: [
+      { job: 'plantout', from: '10-29', to: '11-15', note: "already in the ground" },
+      { job: 'harvest', from: '07-01', to: '09-30', note: "for drying, from 2027" },
+    ],
+  },
+  {
+    id: 'skimmia',
+    name: "Skimmia ×3",
+    note: "bed 3, east of the shrubs",
+    spans: [
+      { job: 'plantout', from: '03-15', to: '05-15', note: "planted out from the frame after hardening off" },
+    ],
+  },
+  {
+    id: 'hebe',
+    name: "Hebe pimeleoides ×3",
+    note: "bed 3, east of the shrubs",
+    spans: [
+      { job: 'plantout', from: '04-15', to: '05-31', note: "once the frost has gone" },
+      { job: 'harvest', from: '06-01', to: '09-30', note: "foliage" },
+    ],
+  },
+  {
+    id: 'tellima',
+    name: "Tellima grandiflora ×2",
+    note: "bed 3, east of the shrubs",
+    spans: [
+      { job: 'plantout', from: '03-15', to: '05-15', note: "planted out from the frame after hardening off" },
+      { job: 'harvest', from: '05-15', to: '07-31', note: "spires for cutting" },
+    ],
+  },
+  {
+    id: 'gladiolus',
+    name: "Gladiolus byzantinus 'White' ×6",
+    note: "corms, bed 7 south end",
+    spans: [
+      { job: 'plantout', from: '11-01', to: '12-15', note: "corms 10 cm deep, coming — plant on arrival" },
+      { job: 'harvest', from: '06-01', to: '07-15' },
+    ],
+  },
+  {
+    id: 'iris-dreaming-green',
+    name: "Iris 'Dreaming Green' ×6",
+    note: "rhizomes, bed 7 south end",
+    spans: [
+      { job: 'plantout', from: '03-01', to: '04-30', note: "divide and plant out (or on arrival)" },
+      { job: 'harvest', from: '05-15', to: '06-30' },
+    ],
+  },
+  {
+    id: 'salvia-viridis',
+    name: "Clary sage 'White Swan'",
+    note: "new seed",
+    spans: [
+      { job: 'sow', from: '03-01', to: '04-15' },
+      { job: 'plantout', from: '05-01', to: '05-20' },
+      { job: 'harvest', from: '06-15', to: '08-31' },
+    ],
+  },
+  {
+    id: 'sweet-pea-spring-sunshine',
+    name: "Sweet peas, Spring Sunshine (3)",
+    note: "new seed — Lt Blue, Champagne, Nancy",
+    spans: [
+      { job: 'sow', from: '03-01', to: '03-15', note: "sow in the frame for the June gap" },
+      { job: 'potup', from: '04-01', to: '04-15' },
+      { job: 'harden', from: '05-01', to: '05-15' },
+      { job: 'plantout', from: '05-15', to: '05-31' },
+      { job: 'harvest', from: '06-15', to: '08-31' },
+    ],
+  },
+  {
+    id: 'snapdragon',
+    name: "Snapdragon Snapstar (white, pink)",
+    note: "new seed",
+    spans: [
+      { job: 'sow', from: '02-01', to: '03-15' },
+      { job: 'potup', from: '04-01', to: '04-20' },
+      { job: 'harden', from: '05-01', to: '05-14' },
+      { job: 'plantout', from: '05-15', to: '05-31' },
+      { job: 'harvest', from: '06-01', to: '09-30' },
+    ],
+  },
+  {
+    id: 'stocks-stox',
+    name: "Stocks 'Stox' (Champagne, Rose Pink)",
+    note: "new seed, two colours",
+    spans: [
+      { job: 'sow', from: '03-01', to: '03-15', note: "batch 1 in the frame; autumn-sow as back-up" },
+      { job: 'potup', from: '04-01', to: '04-20' },
+      { job: 'harden', from: '05-01', to: '05-14' },
+      { job: 'plantout', from: '05-15', to: '05-31' },
+      { job: 'harvest', from: '06-01', to: '08-31' },
+    ],
+  },
+  {
+    id: 'statice-suwo',
+    name: "Statice 'Suworowii' Lilac",
+    note: "new seed, for drying",
+    spans: [
+      { job: 'sow', from: '02-15', to: '03-31' },
+      { job: 'potup', from: '04-15', to: '05-05' },
+      { job: 'harden', from: '05-10', to: '05-24' },
+      { job: 'plantout', from: '05-25', to: '06-05' },
+      { job: 'harvest', from: '07-15', to: '09-30' },
     ],
   },
   {

@@ -18,7 +18,7 @@ export const WEDDING_A: PlantCard[] = [
         'Not applicable (direct sown, or module or bought plant straight to its final place).',
       pinch: 'Not applicable.',
       plantout:
-        'Plant in final position, planter T: 105 bulbs (95 plus 10 insurance) at about 8 × 10 cm, with your 10 alliums between them. In open ground use a bed with sharp drainage (add 3 cm grit around bulbs on clay).',
+        'Plant in final position, planter T: 105 bulbs (95 plus 10 insurance) at about 8 × 10 cm, with 5 of your 10 alliums between them. In open ground use a bed with sharp drainage (add 3 cm grit around bulbs on clay).',
       support:
         "None. Late doubles ('Mount Tacoma', 'Beachberry') have heavy heads: one layer of netting at 30 cm if the site is windy.",
       protect:
@@ -81,7 +81,7 @@ export const WEDDING_A: PlantCard[] = [
         'Not applicable (direct sown, or module or bought plant straight to its final place).',
       pinch: 'Not applicable.',
       plantout:
-        'Final position. About 20 cm apart (planter T holds 105 tulips and 10 alliums), full sun, free-draining.',
+        'Final position. About 20 cm apart (planter T holds the tulips and 5 alliums; the other 5 alliums are in the strip between T and R and round the peony), full sun, free-draining.',
       support: 'None for stems under 90 cm. Tall ones: link stakes with string.',
       protect:
         'Rodent-proof (toxic to them). Fleece or fine mesh in Oct–Nov and Mar–Apr against allium leaf miner.',

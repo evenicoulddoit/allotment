@@ -110,6 +110,8 @@ export const PLANTS_BY_GROUP: Record<GroupId, ChartPlant[]> = Object.fromEntries
 export const MONTH_NOTES: Record<string, string[]> = {
   '2026-10': [
     'Tulips: lay mesh flat over the bed straight after planting and peg it every 20 cm.',
+    'New pots in the ground: genistas ×2, hydrangea, skimmia ×3, hebe ×3, tellima ×2. Water them weekly through the winter if the ground is dry.',
+    'Gladiolus ×6 and Greek iris ×6 are coming: plant the gladiolus corms 10 cm deep on arrival, the iris rhizomes with their tops showing.',
     'Alliums and chives: fleece or fine mesh over them. Leaf miner flies in Oct and Nov.',
     'Cold frame: line the base with 6 mm mesh, close every gap, mesh over each tray.',
     'Tulip batch 2: store in a lidded tin at 5 to 9 °C. Check weekly for mould.',
@@ -143,8 +145,12 @@ export const MONTH_NOTES: Record<string, string[]> = {
     'Fleece tender plants on frosty nights until May.',
     'Insect mesh on hoops over cabbages and carrots.',
     'Pinch cornflower, clarkia and orlaya.',
+    'Snapdragon and stock Stox seedlings in the frame: pot up and harden off ready for late May.',
   ],
   '2027-05': [
+    'Plant out the new seed (snapdragons, stock Stox, clary sage) once the frost has gone.',
+    'Peony: cut 20–25 May at coloured-bud stage; pale doubles bruise, so handle them gently.',
+    'Gladiolus and iris: bud spikes open June, so their foliage is the May contribution.',
     'Clear the fridge of fruit. Clean buckets and snips. Shade cloth ready.',
     '29 May evening: take tulips out, re-cut 2 cm, stand in cold water.',
     '30 May harvest day: cut early, sear poppy stems, condition cool and dark.',
@@ -152,6 +158,7 @@ export const MONTH_NOTES: Record<string, string[]> = {
   ],
   '2027-06': [
     'Clear planters T and R once flowers finish.',
+    'New seed: snapdragons, stocks Stox and clary sage open through the month; statice Suworowii follows.',
     'Strawberries ripen: net the bed and pick daily.',
     'Cut back lavender and thyme after flowering.',
     'Sow Iceland poppies and Lunaria for flowers in 2028.',

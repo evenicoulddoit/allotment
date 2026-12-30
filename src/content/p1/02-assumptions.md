@@ -10,10 +10,16 @@
 
 - **Plot history:** unknown. If any part grew brassicas or onions in 2026, tell me and I will adjust the rotation.
 
-- **Sweet peas:** 74 sown in total — the 40 you listed plus 34 'Spring Sunshine' (seed). Only 48 go on the plot, 24 per planter, so they are not crowded: 24 Spring Sunshine in planter S1 and 24 of the others in S2. The other 26 go in your home garden.
+- **Sweet peas:** 74 sown in total — the 40 you listed plus 34 'Spring Sunshine' (seed). Only 48 go on the plot: one plant per cane, 15 cm apart, in the 50 × 410 cm north planter. The other 26 go in your home garden.
 
-- **Raised planters:** 180 × 90 cm, 25 cm deep, no base. The plan buys 4 (2 at minimum), 1 of them now, and no extenders ([Part 4](#/p4/planters)).
+- **Raised planters:** 180 × 90 cm, 25 cm deep, no base. The plan buys 4 (2 at minimum), 1 of them now, and no extenders ([Part 4](#/p4/planters)). The sweet-pea planter in the north block is already built (50 × 410 cm) and is not one of the four.
 
 - **Entrance:** the plot has no gate or physical boundary. The layout treats the south end, where the main path starts, as where you arrive and work (confirmed by the owner that there is no gate).
 
 - **Quantities:** you gave counts for bulbs and a few flowers. For everything else, each card suggests a target plant number.
+
+- **The new list (October 2026):** read from the "new plants" PDF and your diagram. Already in the ground: 2 genistas (1 l pots), 1 hydrangea (1 l), 1 peony 'Peach-a-Licious' and 4 geums (9 cm pots). In the cold frame awaiting planting: skimmia ×3 (in bud), hebe pimeleoides ×3 and tellima grandiflora ×2. Still to come: gladiolus byzantinus 'White' ×6 corms and iris 'Dreaming Green' ×6 rhizomes. New seed: clary sage 'White Swan', three Spring Sunshine sweet peas (Lt Blue, Champagne, Nancy), snapdragon 'Snapstar' F1 in white and pink, stock 'Stox' in Champagne and Rose Pink, and statice 'Suworowii' Lilac. One strawberry is arriving, not twenty.
+
+- **The alliums:** ten in total. Five were planted in planter T as one of its guards; five more came with the new list — at the peony and in the gap between planters T and R.
+
+- **The daffodils:** all planted, in rows round the sweet-pea planter, round the peony, and round planters T and R. The swathes on your diagram are the whole stock.
