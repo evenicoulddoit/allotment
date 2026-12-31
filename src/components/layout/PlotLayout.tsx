@@ -30,6 +30,15 @@ const HALO = {
   strokeLinejoin: 'round' as const,
 }
 
+/**
+ * One type scale for the drawing, in viewBox units. Every label uses one of
+ * these three sizes so nothing reads twice as loud as its neighbours:
+ * - label: bed and planter names
+ * - small: tight boxes (Brassica, Compost, Onions & chives, Tomatoes)
+ * - annotation: pot sizes, plant counts and the frame
+ */
+const FS = { label: 3.0, small: 2.6, annotation: 2.4 }
+
 const C = {
   ground: '#dce8d2',
   path: '#e2d5bb',
@@ -80,12 +89,12 @@ const BEDS: Bed[] = [
   { n: 2, x: 2.0, y: 4.7, w: 42.2, h: 7.2, fill: C.perennials, label: '' },
   { n: 3, x: 0.4, y: 12.2, w: 45.0, h: 4.2, fill: C.shrubs, label: '' },
   { n: 4, x: 0.4, y: 16.6, w: 18.6, h: 3.4, fill: C.perennials, label: '' },
-  { n: 5, x: 22, y: 25, w: 13, h: 35, fill: C.roots, label: 'Onions & chives', vertical: true, fontSize: 2.6, labelY: 49.5 },
+  { n: 5, x: 22, y: 25, w: 13, h: 35, fill: C.roots, label: 'Onions & chives', vertical: true, fontSize: FS.small, labelY: 49.5 },
   { n: 6, x: 45, y: 60, w: 13, h: 61, fill: C.roots, label: 'Carrots and beetroot', vertical: true },
   { n: 7, x: 64, y: 25, w: 13, h: 60, fill: C.summer, label: 'Summer cutting and drying', vertical: true, badgeY: 33.5 },
-  { n: 8, x: 64, y: 89, w: 13, h: 32, fill: C.tomatoes, label: 'Tomatoes and peppers', vertical: true, fontSize: 2.8 },
+  { n: 8, x: 64, y: 89, w: 13, h: 32, fill: C.tomatoes, label: 'Tomatoes and peppers', vertical: true, fontSize: FS.small },
   { n: 9, x: 46, y: 145, w: 31, h: 10, fill: C.herbs, label: 'Herb bed' },
-  { n: 10, x: 66, y: 20, w: 11, h: 11, fill: C.grey, label: 'Compost', fontSize: 2.6 },
+  { n: 10, x: 66, y: 20, w: 11, h: 11, fill: C.grey, label: 'Compost', fontSize: FS.annotation },
   { n: 11, x: 3, y: 145, w: 32, h: 10, fill: C.grey, label: 'Work area' },
 ]
 
@@ -342,7 +351,7 @@ export function PlotLayout() {
           x={SWEET_PEA.x + SWEET_PEA.w / 2}
           y={SWEET_PEA.y + 3.4}
           fill="#fff"
-          fontSize="2.4"
+          fontSize={FS.small}
           fontWeight="600"
           textAnchor="middle"
         >
@@ -352,11 +361,11 @@ export function PlotLayout() {
         {/* Genista ×2 and hydrangea (1 l pots), west of the planter. */}
         <circle cx="4.8" cy="2.0" r="2.0" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
         <circle cx="9.2" cy="2.0" r="2.0" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="12.8" y="2.8" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
+        <text x="12.8" y="2.8" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Genista ×2 (1 l)
         </text>
         <circle cx="11" cy="14.4" r="1.9" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="14.2" y="15.2" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
+        <text x="14.2" y="15.2" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Hydrangea (1 l)
         </text>
 
@@ -364,14 +373,14 @@ export function PlotLayout() {
         {[19.0, 20.4, 21.8, 23.2].map((x) => (
           <circle key={x} cx={x} cy="18.2" r="0.9" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
         ))}
-        <text x="25.0" y="19.0" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
+        <text x="25.0" y="19.0" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Geum ×4 (9 cm)
         </text>
 
         {/* The peony, in its bed: a daffodil ring outside an allium ring. */}
         <circle cx="55.5" cy="27.5" r="4.6" fill="none" stroke={C.ring} strokeWidth="0.5" strokeDasharray="1.1 0.9" />
         <circle cx="55.5" cy="27.5" r="3.2" fill={C.wedding} stroke={C.ink} strokeWidth="0.5" />
-        <text x="55.5" y="35.2" fill={C.ink} fontSize="2.2" textAnchor="middle" {...HALO}>
+        <text x="55.5" y="35.2" fill={C.ink} fontSize={FS.annotation} textAnchor="middle" {...HALO}>
           Peony
         </text>
 
@@ -413,7 +422,7 @@ export function PlotLayout() {
               x={p.x + 10}
               y={p.y + 6}
               fill={C.ink}
-              fontSize="2.8"
+              fontSize={FS.label}
               fontWeight="600"
               textAnchor="middle"
               {...HALO}
@@ -437,7 +446,7 @@ export function PlotLayout() {
           x="7"
           y="135"
           fill={C.ink}
-          fontSize="2.4"
+          fontSize={FS.annotation}
           textAnchor="middle"
           transform="rotate(-90 7 135)"
           {...HALO}
@@ -493,7 +502,7 @@ export function PlotLayout() {
           x={BRASSICA.x + BRASSICA.w / 2}
           y={BRASSICA.y + 7.1}
           fill={C.ink}
-          fontSize="2.4"
+          fontSize={FS.small}
           fontWeight="600"
           textAnchor="middle"
           {...HALO}
@@ -575,7 +584,7 @@ function BedLabel({ bed }: { bed: Bed }) {
         /* Short beds sit their label left of the guard dots. */
         y={bed.vertical ? cy : bed.h <= 12 ? bed.y + 7.2 : bed.y + 8.2}
         fill={C.ink}
-        fontSize={bed.fontSize ?? (bed.vertical ? 3.4 : 2.9)}
+        fontSize={bed.fontSize ?? FS.label}
         fontWeight="600"
         textAnchor={bed.vertical || bed.w <= 12 ? 'middle' : 'start'}
         transform={bed.vertical ? `rotate(-90 ${cx} ${cy})` : undefined}
