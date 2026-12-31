@@ -20,12 +20,15 @@ import styles from './PlotLayout.module.css'
 const PLOT = { x: 0, y: 0, w: 80, h: 156 }
 
 /**
- * The new planting's own little compass, drawn in the top-right corner so
- * that the peony's ring reads as a ring and the sweet-pea planter can run
- * across the top while its 410 cm is its long dimension. Everything else on
- * the page is north-up.
+ * A pale halo behind in-diagram text so labels stay legible over the bed
+ * fills, the daffodil dots and the dashed mesh outlines.
  */
-const COMPASS = { x: 52, y: 7, r: 2.4 }
+const HALO = {
+  paintOrder: 'stroke' as const,
+  stroke: '#fff',
+  strokeWidth: 0.85,
+  strokeLinejoin: 'round' as const,
+}
 
 const C = {
   ground: '#dce8d2',
@@ -76,9 +79,9 @@ const BEDS: Bed[] = [
   { n: 5, x: 22, y: 25, w: 13, h: 35, fill: C.roots, label: 'Onions and chives', vertical: true },
   { n: 6, x: 45, y: 60, w: 13, h: 61, fill: C.roots, label: 'Carrots and beetroot', vertical: true },
   { n: 7, x: 64, y: 25, w: 13, h: 60, fill: C.summer, label: 'Summer cutting and drying', vertical: true },
-  { n: 8, x: 64, y: 89, w: 13, h: 32, fill: C.tomatoes, label: 'Tomatoes and peppers', vertical: true, fontSize: 2.1 },
+  { n: 8, x: 64, y: 89, w: 13, h: 32, fill: C.tomatoes, label: 'Tomatoes and peppers', vertical: true, fontSize: 2.8 },
   { n: 9, x: 46, y: 145, w: 31, h: 10, fill: C.herbs, label: 'Herb bed' },
-  { n: 10, x: 66, y: 20, w: 11, h: 11, fill: C.grey, label: 'Compost', fontSize: 1.9 },
+  { n: 10, x: 66, y: 20, w: 11, h: 11, fill: C.grey, label: 'Compost', fontSize: 2.6 },
   { n: 11, x: 3, y: 145, w: 32, h: 10, fill: C.grey, label: 'Work area' },
 ]
 
@@ -299,9 +302,10 @@ export function PlotLayout() {
         />
         <text
           x={SWEET_PEA.x + SWEET_PEA.w / 2}
-          y={SWEET_PEA.y + 3.0}
+          y={SWEET_PEA.y + 3.4}
           fill="#fff"
-          fontSize="1.9"
+          fontSize="2.4"
+          fontWeight="600"
           textAnchor="middle"
         >
           Sweet pea 50 × 410 cm
@@ -310,11 +314,11 @@ export function PlotLayout() {
         {/* Genista ×2 and hydrangea (1 l pots), west of the planter. */}
         <circle cx="5" cy="1.7" r="2.2" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
         <circle cx="9.5" cy="1.7" r="2.2" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="12.4" y="2.4" fill={C.ink} fontSize="1.5" textAnchor="start">
-          2× Genista (1 l)
+        <text x="12.6" y="0.8" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
+          Genista ×2 (1 l)
         </text>
         <circle cx="11" cy="14.0" r="2.0" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="13.6" y="14.6" fill={C.ink} fontSize="1.5" textAnchor="start">
+        <text x="14.0" y="14.8" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
           Hydrangea (1 l)
         </text>
 
@@ -322,26 +326,16 @@ export function PlotLayout() {
         {[19.0, 20.4, 21.8, 23.2].map((x) => (
           <circle key={x} cx={x} cy="18.2" r="0.9" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
         ))}
-        <text x="24.4" y="18.7" fill={C.ink} fontSize="1.6" textAnchor="start">
+        <text x="25.0" y="19.0" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
           Geum ×4 (9 cm)
         </text>
 
         {/* The peony, in its bed: a daffodil ring outside an allium ring. */}
         <circle cx="55.5" cy="27.5" r="4.6" fill="none" stroke={C.ring} strokeWidth="0.5" strokeDasharray="1.1 0.9" />
         <circle cx="55.5" cy="27.5" r="3.2" fill={C.wedding} stroke={C.ink} strokeWidth="0.5" />
-
-        {/* The compass for the new block: north points left on this corner
-            of the page, as it does on your diagram. */}
-        <g>
-          <circle cx={COMPASS.x} cy={COMPASS.y} r={COMPASS.r} fill="#fff" stroke={C.ink} strokeWidth="0.45" />
-          <path
-            d={`M${COMPASS.x - COMPASS.r} ${COMPASS.y} l${COMPASS.r * 0.8} -${COMPASS.r * 0.45} v${COMPASS.r * 0.9} z`}
-            fill={C.ink}
-          />
-          <text x={COMPASS.x - 0.2} y={COMPASS.y + COMPASS.r + 1.8} fill={C.ink} fontSize="1.6" textAnchor="middle">
-            N of new block
-          </text>
-        </g>
+        <text x="55.5" y="35.2" fill={C.ink} fontSize="2.2" textAnchor="middle" {...HALO}>
+          Peony
+        </text>
 
         {/* Daffodil rows: the outlines, then the bulbs. */}
         {DAFFODIL_ROWS.map((d) => (
@@ -357,12 +351,12 @@ export function PlotLayout() {
           />
         ))}
         {RING_DOTS.map((r) => (
-          <circle key={`ring-${r.x}-${r.y}`} cx={r.x} cy={r.y} r="0.6" fill={C.ring} />
+          <circle key={`ring-${r.x}-${r.y}`} cx={r.x} cy={r.y} r="0.7" fill={C.ring} />
         ))}
 
         {/* The ten new alliums: 5 at the peony, 5 between T and R. */}
         {ALLIUMS.map((a) => (
-          <circle key={`allium-${a.x}-${a.y}`} cx={a.x} cy={a.y} r="0.8" fill={GUARD_COLOURS.allium} />
+          <circle key={`allium-${a.x}-${a.y}`} cx={a.x} cy={a.y} r="0.9" fill={GUARD_COLOURS.allium} />
         ))}
 
         {/* Guard-plant markers. */}
@@ -371,7 +365,7 @@ export function PlotLayout() {
             key={`${g.k}-${g.x}-${g.y}`}
             cx={g.x}
             cy={g.y}
-            r="0.85"
+            r="0.95"
             fill={GUARD_COLOURS[g.k]}
           />
         ))}
@@ -392,8 +386,10 @@ export function PlotLayout() {
               x={p.x + 10}
               y={p.y + 6}
               fill={C.ink}
-              fontSize="2.1"
+              fontSize="2.8"
+              fontWeight="600"
               textAnchor="middle"
+              {...HALO}
             >
               {p.label}
             </text>
@@ -414,9 +410,10 @@ export function PlotLayout() {
           x="7"
           y="135"
           fill={C.ink}
-          fontSize="1.8"
+          fontSize="2.4"
           textAnchor="middle"
           transform="rotate(-90 7 135)"
+          {...HALO}
         >
           Frame
         </text>
@@ -428,33 +425,33 @@ export function PlotLayout() {
           stroke={C.ink}
           strokeWidth="0.6"
         />
-        <text x="40" y="169" fill={C.ink} fontSize="2.4" textAnchor="middle">
+        <text x="40" y="169" fill={C.ink} fontSize="2.9" textAnchor="middle">
           Entrance (south end)
         </text>
 
         {/* North arrow. */}
         <path d="M86 38 V22" stroke={C.ink} strokeWidth="0.8" />
         <path d="M86 20 L83.4 25 h5.2 z" fill={C.ink} />
-        <text x="86" y="44" fill={C.ink} fontSize="2.6" fontWeight="700" textAnchor="middle">
+        <text x="86" y="44" fill={C.ink} fontSize="3.2" fontWeight="700" textAnchor="middle">
           N
         </text>
 
         {/* 2 m scale bar. */}
         <path d="M3 174 h20" stroke={C.ink} strokeWidth="0.9" />
         <path d="M3 171.5 v5 M23 171.5 v5" stroke={C.ink} strokeWidth="0.9" />
-        <text x="13" y="170.6" fill={C.ink} fontSize="2.1" textAnchor="middle">
+        <text x="13" y="170.6" fill={C.ink} fontSize="2.7" textAnchor="middle">
           2 m
         </text>
 
         {/* Dimensions: the width sits above the plot, as on the drawing. */}
-        <text x="40" y="-2.5" fill={C.ink} fontSize="2.4" textAnchor="middle">
+        <text x="40" y="-2.5" fill={C.ink} fontSize="3" textAnchor="middle">
           8 m
         </text>
         <text
           x="0"
           y="0"
           fill={C.ink}
-          fontSize="2.2"
+          fontSize="2.8"
           textAnchor="middle"
           transform="translate(-4 78) rotate(-90)"
         >
@@ -499,15 +496,22 @@ function BedShape({ bed }: { bed: Bed }) {
         stroke={C.ink}
         strokeWidth="0.45"
       />
-      <Badge x={bed.x + 2} y={bed.y + 2.4} label={String(bed.n)} tone="ink" />
+      <Badge
+        x={bed.h < 5 ? bed.x + bed.w - 2.4 : bed.x + 2.2}
+        y={bed.y + 2.7}
+        label={String(bed.n)}
+        tone="ink"
+      />
       <text
         x={bed.vertical ? cx : bed.w <= 12 ? cx : bed.x + 4.6}
         /* Short beds sit their label left of the guard dots. */
-        y={bed.vertical ? cy : bed.h <= 12 ? bed.y + 6 : bed.y + 8.2}
+        y={bed.vertical ? cy : bed.h <= 12 ? bed.y + 7.2 : bed.y + 8.2}
         fill={C.ink}
-        fontSize={bed.fontSize ?? (bed.vertical ? 2.5 : 2.2)}
+        fontSize={bed.fontSize ?? (bed.vertical ? 3.4 : 2.9)}
+        fontWeight="600"
         textAnchor={bed.vertical || bed.w <= 12 ? 'middle' : 'start'}
         transform={bed.vertical ? `rotate(-90 ${cx} ${cy})` : undefined}
+        {...HALO}
       >
         {bed.label}
       </text>
@@ -516,8 +520,9 @@ function BedShape({ bed }: { bed: Bed }) {
           x={bed.x + 4.6}
           y={bed.y + (bed.h <= 12 ? 8.4 : 10.4)}
           fill={C.ink}
-          fontSize="1.7"
+          fontSize="2.2"
           textAnchor="start"
+          {...HALO}
         >
           {bed.sub}
         </text>
@@ -540,12 +545,12 @@ function Badge({
 }) {
   return (
     <>
-      <circle cx={x} cy={y} r="1.7" fill={tone === 'ink' ? C.ink : '#b03466'} />
+      <circle cx={x} cy={y} r="2.0" fill={tone === 'ink' ? C.ink : '#b03466'} />
       <text
         x={x}
-        y={y + 0.8}
+        y={y + 0.9}
         fill="#fff"
-        fontSize="2"
+        fontSize="2.4"
         fontWeight="700"
         textAnchor="middle"
       >
