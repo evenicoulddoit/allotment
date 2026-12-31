@@ -20,8 +20,8 @@ Of the 125 m², the beds below total about 41.5 m², with about 5.3 m² of plant
 | 9 Herb bed | 3.1 | 8.2 | Rosemary, thyme, lavender, chives, mint and applemint in sunk pots (kept apart). | By the entrance for picking. Cuttings and divisions from here feed the guard strips. |
 | 10 Compost | 1.2 | 4.4 | Two closed bins with a mesh base. | The far corner from the bulb planters. Open heaps feed rats. |
 | 11 Work area | 3.2 | 8.4 | Potting bench, water butt, tool box, boards stood 30 cm off the ground. | Next to the cold frame. Keep it tidy: stacked timber and old sacks shelter mice. |
-| T, R planters | 1.6 each | 5.4 each | See [Raised planters](#/p4/planters). Daffodil ring around each. | Nearest the entrance; rodents avoid ground people cross. |
-| Sweet-pea planter | 2.05 | 10.0 | 50 × 410 cm; 48 plants, one per cane. Daffodil row round it. | Already in the ground. The old S1 and S2 are gone — this replaces both. |
-| Cold frame | 0.7 | 3.4 | 18 trays, 6 mm mesh floor, mesh over vents. | South-west of the entrance beside the planters. |
+| T, R planters | 1.6 each | 5.4 each | See [Raised planters](#/p4/planters). Daffodil ring around each. | Inside the entrance, either side of the main path; rodents avoid ground people cross. |
+| Sweet-pea planter | 2.05 | 9.2 | 50 × 410 cm; 48 plants, one per cane. Daffodil row round it. | Already in the ground. The old S1 and S2 are gone — this replaces both. |
+| Cold frame | 0.7 | 3.4 | 18 trays, 6 mm mesh floor, mesh over vents. | West side at the south end, beside planter T. |
 
 The wedding annuals (larkspur, clarkia, orlaya, nigella, cornflower, Bridal Silk poppy) go in bed 7, below the dahlias; the brassica block is in bed 5's ground with the single strawberry beside it; didiscus and eucalyptus sit in bed 1. See [rotation](#/p4/rotation) for where each family goes next year.

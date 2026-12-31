@@ -30,7 +30,7 @@ Crops in the same family share pests and diseases, so they travel together and n
 
 ## Design rules I used
 
-- Rodent-attractive plants live in the most-visited, most-fenced places: the tulip and ranunculus planters (T, R) sit nearest the entrance, and the sweet-pea planter in the north block is the one you walk past every time. Tulips and sweet peas are the likely targets.
+- Rodent-attractive plants live in the most-visited, most-fenced places: the tulip and ranunculus planters (T, R) sit just inside the entrance, either side of the main path, and the sweet-pea planter in the north block is the one you walk past every time. Tulips and sweet peas are the likely targets.
 - Daffodils and alliums ring the sweet-pea planter, the peony, and planters T and R. Mice, voles and squirrels avoid them, so they act as a living border. All the daffodils are planted; the rings are the whole stock.
 - The new pots (genista, hydrangea, skimmia, hebe, tellima, Mammoth Excelsior stocks) came from a nursery: check the compost for vine weevil grubs before they go in the bed.
 - Tall to the north, short to the south so nothing shades the cutting beds.
