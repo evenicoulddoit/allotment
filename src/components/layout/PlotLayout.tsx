@@ -58,6 +58,7 @@ const C = {
   frame: '#6b7f8c',
   marker: '#b03466',
   ink: '#16231c',
+  bees: '#f2d879',
 }
 
 interface Bed {
@@ -92,10 +93,10 @@ const BEDS: Bed[] = [
   // hydrangea, geums and the planned skimmia/hebe/tellima; the peony bed (1)
   // is east of the planter and clear of the paths; the perennials (4) get the
   // free north-east strip, still on the north edge.
-  { n: 1, x: 49.6, y: 20, w: 11.5, h: 16, fill: C.perennials, label: '' },
-  { n: 2, x: 3, y: 1.2, w: 41, h: 5, fill: C.perennials, label: '' },
-  { n: 3, x: 0.4, y: 8.2, w: 44.6, h: 10.8, fill: C.shrubs, label: '', badgeX: 42.6, badgeY: 10.4 },
-  { n: 4, x: 45.4, y: 0.4, w: 31.6, h: 9.0, fill: C.perennials, label: 'Perennials' },
+  { n: 1, x: 55.2, y: 1.0, w: 11.8, h: 15.4, fill: C.perennials, label: '' },
+  { n: 2, x: 13, y: 1.4, w: 41, h: 5, fill: C.perennials, label: '' },
+  { n: 3, x: 0.4, y: 8.2, w: 50.0, h: 10.8, fill: C.shrubs, label: '', badgeX: 48.2, badgeY: 10.4 },
+  { n: 4, x: 67.6, y: 0.4, w: 9.4, h: 18.6, fill: C.perennials, label: 'Perennials', vertical: true, fontSize: FS.small },
   { n: 5, x: 22, y: 25, w: 13, h: 35, fill: C.roots, label: 'Onions & chives', vertical: true, fontSize: FS.small, labelY: 49.5 },
   { n: 6, x: 45, y: 60, w: 13, h: 61, fill: C.roots, label: 'Carrots and beetroot', vertical: true },
   { n: 7, x: 64, y: 31, w: 13, h: 58, fill: C.summer, label: 'Summer cutting and drying', vertical: true, badgeY: 35.5 },
@@ -121,7 +122,8 @@ const MESH: { x: number; y: number; w: number; h: number }[] = [
 /** Mown strip between the brassicas and the onions. */
 const GUARD_STRIP = { x: 22, y: 60, w: 13, h: 5 }
 
-/** The 2026 planters, now at the south end and the north. */
+/** The 2026 planters, now at the south end and the north: 180 x 50 cm. */
+const PLANTER = { w: 18, h: 5 }
 const PLANTERS = [
   { id: 'T', x: 12, y: 130, label: 'Tulips' },
   { id: 'R', x: 50, y: 130, label: 'Ranunculus' },
@@ -129,10 +131,16 @@ const PLANTERS = [
 
 /**
  * The sweet-pea planter (50 x 410 cm), dropped into the north block in the
- * diagram's own orientation (its 50 cm sides north and south). The compass
- * mark in the top-right corner turns the page's north a quarter to match.
+ * diagram's own orientation (its 50 cm sides north and south), with the gap
+ * at its west end for the genistas.
  */
-const SWEET_PEA = { x: 3, y: 1.2, w: 41, h: 5 }
+const SWEET_PEA = { x: 13, y: 1.4, w: 41, h: 5 }
+
+/** The peony, east of the sweet-pea planter in the north band. */
+const PEONY = { x: 61, y: 8 }
+
+/** The west arm of the shrub bed (3), where the genistas sit beside the planter. */
+const SHRUB_ARM = { x: 0.4, y: 1.0, w: 11.4, h: 7.2 }
 
 /**
  * Daffodil rows: the bulbs the diagram already shows round the sweet-pea
@@ -141,56 +149,61 @@ const SWEET_PEA = { x: 3, y: 1.2, w: 41, h: 5 }
  */
 const DAFFODIL_ROWS: { x: number; y: number; w: number; h: number }[] = [
   // Round the sweet-pea planter, 10 cm out from its edge on the long sides.
-  { x: 2.0, y: 0.4, w: 42.2, h: 0.6 },
-  { x: 2.0, y: 7.0, w: 42.2, h: 0.6 },
-  { x: 1.4, y: 1.0, w: 0.6, h: 6.0 },
-  { x: 44.2, y: 1.0, w: 0.6, h: 6.0 },
-  // Round planters T and R.
-  { x: 9.5, y: 127.5, w: 23, h: 14 },
-  { x: 47.5, y: 127.5, w: 23, h: 14 },
+  { x: 12.0, y: 0.4, w: 43.0, h: 0.6 },
+  { x: 12.0, y: 7.2, w: 43.0, h: 0.6 },
+  { x: 12.0, y: 1.2, w: 0.6, h: 6.0 },
+  { x: 54.4, y: 1.2, w: 0.6, h: 6.0 },
+  // Round planter T (180 x 50 cm).
+  { x: 11.0, y: 129.0, w: 20.0, h: 0.6 },
+  { x: 11.0, y: 135.4, w: 20.0, h: 0.6 },
+  { x: 11.0, y: 129.6, w: 0.6, h: 5.8 },
+  { x: 30.4, y: 129.6, w: 0.6, h: 5.8 },
+  // Round planter R (180 x 50 cm).
+  { x: 49.0, y: 129.0, w: 20.0, h: 0.6 },
+  { x: 49.0, y: 135.4, w: 20.0, h: 0.6 },
+  { x: 49.0, y: 129.6, w: 0.6, h: 5.8 },
+  { x: 68.4, y: 129.6, w: 0.6, h: 5.8 },
 ]
 
 /** Daffodil bulbs on each row, every 15 cm. */
 const RING_DOTS: { x: number; y: number }[] = [
   // Round the sweet-pea planter: the two 410 cm sides and the two short ends.
-  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 0.7 })),
-  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 7.3 })),
-  ...[1.9, 3.0, 4.1, 5.2, 6.3].map((y) => ({ x: 1.7, y })),
-  ...[1.9, 3.0, 4.1, 5.2, 6.3].map((y) => ({ x: 44.5, y })),
+  ...Array.from({ length: 28 }, (_, i) => ({ x: 12.6 + i * 1.5, y: 0.7 })),
+  ...Array.from({ length: 28 }, (_, i) => ({ x: 12.6 + i * 1.5, y: 7.5 })),
+  ...[2.2, 3.4, 4.6, 5.8].map((y) => ({ x: 12.3, y })),
+  ...[2.2, 3.4, 4.6, 5.8].map((y) => ({ x: 54.7, y })),
   // Round the peony: bulbs every 15 cm on a 1 m ring.
   ...Array.from({ length: 12 }, (_, i) => {
     const a = (i * 30 * Math.PI) / 180
-    return { x: 55.5 + 5 * Math.cos(a), y: 27.5 + 5 * Math.sin(a) }
+    return { x: PEONY.x + 5 * Math.cos(a), y: PEONY.y + 5 * Math.sin(a) }
   }),
   // Round planter T.
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 9.5 + i * 3, y: 127.5 })),
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 9.5 + i * 3, y: 141.5 })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 9.5, y })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 32.5, y })),
+  ...Array.from({ length: 7 }, (_, i) => ({ x: 11.5 + i * 3.0, y: 129.3 })),
+  ...Array.from({ length: 7 }, (_, i) => ({ x: 11.5 + i * 3.0, y: 135.7 })),
+  ...[130.6, 132.0, 133.4, 134.8].map((y) => ({ x: 11.3, y })),
+  ...[130.6, 132.0, 133.4, 134.8].map((y) => ({ x: 30.7, y })),
   // Round planter R.
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 47.5 + i * 3, y: 127.5 })),
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 47.5 + i * 3, y: 141.5 })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 47.5, y })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 70.5, y })),
+  ...Array.from({ length: 7 }, (_, i) => ({ x: 49.5 + i * 3.0, y: 129.3 })),
+  ...Array.from({ length: 7 }, (_, i) => ({ x: 49.5 + i * 3.0, y: 135.7 })),
+  ...[130.6, 132.0, 133.4, 134.8].map((y) => ({ x: 49.3, y })),
+  ...[130.6, 132.0, 133.4, 134.8].map((y) => ({ x: 68.7, y })),
 ]
 
 /** The twenty alliums: ten in planter T, five round the peony, five in the gap. */
 const ALLIUMS: { x: number; y: number }[] = [
-  // Ten in planter T between the tulips (around the label).
-  ...[17.5, 21, 24.5, 28].map((x) => ({ x, y: 132.3 })),
-  ...[15.5, 19, 22.5, 26].map((x) => ({ x, y: 137.7 })),
-  { x: 14.2, y: 135 },
-  { x: 28.2, y: 135 },
+  // Ten in planter T between the tulips (two rows, each side of the label).
+  ...[17.2, 19.6, 22.0, 24.4, 26.8].map((x) => ({ x, y: 131.0 })),
+  ...[17.2, 19.6, 22.0, 24.4, 26.8].map((x) => ({ x, y: 134.2 })),
   // Five round the peony: four on a ring between the disc and the daffodils,
   // one below it.
   ...Array.from({ length: 4 }, (_, i) => {
     const a = (45 + i * 90) * (Math.PI / 180)
-    return { x: 55.5 + 3.7 * Math.cos(a), y: 27.5 + 3.7 * Math.sin(a) }
+    return { x: PEONY.x + 3.7 * Math.cos(a), y: PEONY.y + 3.7 * Math.sin(a) }
   }),
-  { x: 55.5, y: 31.2 },
+  { x: PEONY.x, y: PEONY.y + 3.7 },
   // Five in the soil strip between the main path (ends x45) and planter R's
-  // daffodil row (starts x47.5), i.e. the strip against R.
-  ...[129.6, 132.4, 135.2, 138.0, 140.8].map((y) => ({ x: 46.2, y })),
+  // daffodil row (starts x49), i.e. the strip against R.
+  ...[127.4, 130.2, 133.0, 135.8, 138.6].map((y) => ({ x: 46.2, y })),
 ]
 
 /** Guard-plant markers, measured from the drawing. */
@@ -213,8 +226,8 @@ const GUARD_LETTERS: Record<string, string> = {
 
 /** Chives at both ends of planter R (drawn over the planter fill). */
 const PLANTER_GUARDS: { x: number; y: number; k: string }[] = [
-  { x: 51.3, y: 137.9, k: 'chives' },
-  { x: 66.7, y: 137.9, k: 'chives' },
+  { x: 51.0, y: 134.5, k: 'chives' },
+  { x: 67.0, y: 134.5, k: 'chives' },
 ]
 
 /** Guard-plant markers, at the positions the bible's drawing uses. */
@@ -331,6 +344,18 @@ export function PlotLayout() {
           strokeWidth="0.4"
         />
 
+        {/* Bed 3's west arm: the shrub bed reaches up beside the planter so
+            the genistas sit in it, in the gap west of the planter. */}
+        <rect
+          x={SHRUB_ARM.x}
+          y={SHRUB_ARM.y}
+          width={SHRUB_ARM.w}
+          height={SHRUB_ARM.h}
+          fill={C.shrubs}
+          stroke={C.ink}
+          strokeWidth="0.45"
+        />
+
         {/* Bed rectangles first; their numbers and labels go on a top layer
             at the end so planters, compost and guard dots never bury them. */}
         {BEDS.map((b) => (
@@ -355,8 +380,8 @@ export function PlotLayout() {
 
         {/* The new planting, drawn in the orientation of your diagram: the
             sweet-pea planter lies across the top with its 50 cm sides north
-            and south; the peony is in the top-left of bed 1. The compass at
-            the top right turns the page's north a quarter to match. */}
+            and south and the genistas in the gap to its west; the peony is
+            level with it to the east. */}
         <rect
           x={SWEET_PEA.x}
           y={SWEET_PEA.y}
@@ -377,23 +402,24 @@ export function PlotLayout() {
           Sweet pea 50 × 410 cm
         </text>
 
-        {/* Shrub bed (3), as planted and planned: genistas ×2 and hydrangea
-            at the west, geums ×4 along its south edge, tellima ×2, skimmia ×3
-            and hebe ×3 dotted east (the last three are still in the cold
-            frame, but this is their bed). */}
-        <circle cx="3.2" cy="16.6" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <circle cx="6.8" cy="16.6" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="1.6" y="12.0" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
+        {/* Shrub bed (3), as planted and planned: the two genistas beside the
+            planter's west end, the hydrangea directly below them, the geums
+            below the planter, then tellima ×2, skimmia ×3 and hebe ×3 dotted
+            east (the last three are still in the cold frame, but this is
+            their bed). */}
+        <circle cx="4.2" cy="4.6" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <circle cx="7.6" cy="4.6" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <text x="1.4" y="2.5" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Genista
         </text>
-        <circle cx="11.0" cy="16.7" r="1.3" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="13.6" y="12.0" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
+        <circle cx="5.9" cy="11.4" r="1.3" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <text x="7.7" y="12.1" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Hydrangea
         </text>
-        {[15.6, 17.2, 18.8, 20.4].map((x) => (
-          <circle key={x} cx={x} cy="16.7" r="0.8" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
+        {[23.0, 24.6, 26.2, 27.8].map((x) => (
+          <circle key={x} cx={x} cy="11.8" r="0.8" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
         ))}
-        <text x="29.2" y="12.0" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
+        <text x="29.4" y="12.4" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Geum ×4
         </text>
         {[22.4, 23.4].map((x) => (
@@ -407,9 +433,9 @@ export function PlotLayout() {
         ))}
 
         {/* The peony, in its bed: a daffodil ring outside an allium ring. */}
-        <circle cx="55.5" cy="27.5" r="4.6" fill="none" stroke={C.ring} strokeWidth="0.5" strokeDasharray="1.1 0.9" />
-        <circle cx="55.5" cy="27.5" r="3.2" fill={C.wedding} stroke={C.ink} strokeWidth="0.5" />
-        <text x="55.5" y="35.2" fill={C.ink} fontSize={FS.annotation} textAnchor="middle" {...HALO}>
+        <circle cx={PEONY.x} cy={PEONY.y} r="4.6" fill="none" stroke={C.ring} strokeWidth="0.5" strokeDasharray="1.1 0.9" />
+        <circle cx={PEONY.x} cy={PEONY.y} r="3.2" fill={C.wedding} stroke={C.ink} strokeWidth="0.5" />
+        <text x={PEONY.x} y={PEONY.y + 7.7} fill={C.ink} fontSize={FS.annotation} textAnchor="middle" {...HALO}>
           Peony
         </text>
 
@@ -435,24 +461,13 @@ export function PlotLayout() {
             <rect
               x={p.x}
               y={p.y}
-              width="18"
-              height="9"
+              width={PLANTER.w}
+              height={PLANTER.h}
               fill={C.planter}
               stroke="#6d4a29"
               strokeWidth="1"
             />
             <Badge x={p.x + 2} y={p.y + 2} label={p.id} tone="marker" />
-            <text
-              x={p.x + 10}
-              y={p.y + 6}
-              fill={C.ink}
-              fontSize={FS.label}
-              fontWeight="600"
-              textAnchor="middle"
-              {...HALO}
-            >
-              {p.label}
-            </text>
           </g>
         ))}
 
@@ -500,6 +515,31 @@ export function PlotLayout() {
           Entrance (south end)
         </text>
 
+        {/* Kept as found on the diagram: the cordoned-off bee's nest on the
+            west edge and the unknown bush on the east edge. */}
+        <rect
+          x="0.4"
+          y="40.4"
+          width="11.6"
+          height="6.6"
+          fill={C.bees}
+          stroke={C.ink}
+          strokeWidth="0.45"
+        />
+        <text x="6.2" y="43.5" fill={C.ink} fontSize="2.0" textAnchor="middle">
+          Cordoned off
+        </text>
+        <text x="6.2" y="45.9" fill={C.ink} fontSize="2.0" textAnchor="middle">
+          bee's nest
+        </text>
+        <circle cx="76.4" cy="64" r="2.0" fill={C.shrubs} stroke={C.ink} strokeWidth="0.4" />
+        <text x="76.4" y="68.6" fill={C.ink} fontSize="2.0" textAnchor="middle" {...HALO}>
+          Unknown
+        </text>
+        <text x="76.4" y="70.8" fill={C.ink} fontSize="2.0" textAnchor="middle" {...HALO}>
+          bush
+        </text>
+
         {/* North arrow. */}
         <path d="M86 38 V22" stroke={C.ink} strokeWidth="0.8" />
         <path d="M86 20 L83.4 25 h5.2 z" fill={C.ink} />
@@ -532,6 +572,21 @@ export function PlotLayout() {
         {/* Top layer: bed numbers and labels, over planters, compost and dots. */}
         {BEDS.map((b) => (
           <BedLabel key={b.n} bed={b} />
+        ))}
+        {/* Planter names last, so their halos clear the allium and chive dots. */}
+        {PLANTERS.map((p) => (
+          <text
+            key={`label-${p.id}`}
+            x={p.x + PLANTER.w / 2}
+            y={p.y + 3.55}
+            fill={C.ink}
+            fontSize={FS.small}
+            fontWeight="600"
+            textAnchor="middle"
+            {...HALO}
+          >
+            {p.label}
+          </text>
         ))}
         <text
           x={BRASSICA.x + BRASSICA.w / 2}

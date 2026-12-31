@@ -22,7 +22,7 @@
 
 ## October (from the 29th)
 
-- [ ] Buy planter T (180 × 90 cm, 25 cm deep). Lay the 6 mm mesh base, set the planter on it and fold the mesh up the sides ([Part 4](#/p4/planters), [Part 5](#/p5/threats))
+- [ ] Buy planter T (180 × 50 cm, 25 cm deep). Lay the 6 mm mesh base, set the planter on it and fold the mesh up the sides ([Part 4](#/p4/planters), [Part 5](#/p5/threats))
 - [ ] Plant tulip batch 1 (about 48 bulbs) in planter T, 10–15 cm deep, by 20 November. Lay a mesh lid over at once
 - [ ] Plant the daffodil rows round the sweet-pea planter, the peony and T and R, and the alliums (by 15 November)
 - [ ] Soak the new pots (genistas, hydrangea, skimmia, hebe, tellima, Mammoth Excelsior stocks) and give them a weekly drink

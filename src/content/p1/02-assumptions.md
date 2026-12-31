@@ -12,7 +12,7 @@
 
 - **Sweet peas:** 74 sown in total — the 40 you listed plus 34 'Spring Sunshine' (seed). Only 48 go on the plot: one plant per cane, 15 cm apart, in the 50 × 410 cm north planter. The other 26 go in your home garden.
 
-- **Raised planters:** 180 × 90 cm, 25 cm deep, no base. The plan buys 4 (2 at minimum), 1 of them now, and no extenders ([Part 4](#/p4/planters)). The sweet-pea planter in the north block is already built (50 × 410 cm) and is not one of the four.
+- **Raised planters:** 180 × 50 cm, 25 cm deep, no base. The plan buys 4 (2 at minimum), 1 of them now, and no extenders ([Part 4](#/p4/planters)). The sweet-pea planter in the north block is already built (50 × 410 cm) and is not one of the four.
 
 - **Entrance:** the plot has no gate or physical boundary. The layout treats the south end, where the main path starts, as where you arrive and work (confirmed by the owner that there is no gate).
 

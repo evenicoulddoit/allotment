@@ -25,7 +25,7 @@ Mice, voles, squirrels and pigeons are the four things most likely to cost you f
 
 ## Layer 2. Make the plants unreachable
 
-**Planters T and R (bulbs and corms).** The planters have no base, so build the mesh in from the start: lay 6 mm galvanised mesh on the ground, 30 cm wider than the planter all round, set the planter on it, and fold the mesh up the inside walls 15–20 cm and fix it. Overlap joins by 10 cm and wire them (about 3 m² of mesh per planter). Then, straight after planting, lay a mesh lid flat over the whole bed. 25 mm mesh stops squirrels; finer (6 mm) also stops mice, but shoots must be able to grow through it, so remove a fine lid once shoots are 10 cm tall.
+**Planters T and R (bulbs and corms).** The planters have no base, so build the mesh in from the start: lay 6 mm galvanised mesh on the ground, 30 cm wider than the planter all round, set the planter on it, and fold the mesh up the inside walls 15–20 cm and fix it. Overlap joins by 10 cm and wire them (about 2.6 m² of mesh per planter). Then, straight after planting, lay a mesh lid flat over the whole bed. 25 mm mesh stops squirrels; finer (6 mm) also stops mice, but shoots must be able to grow through it, so remove a fine lid once shoots are 10 cm tall.
 
 **In open ground** (any bulbs planted outside the planters), after planting lay 25 mm galvanised wire mesh flat over the whole bed and peg it every 20 cm with an extra 15 cm skirt turned down at the edges. Shoots grow through the holes. Leave it on until growth is 10 cm tall, then remove it — or leave it if it does not restrict the leaves. Mesh as fine as 6 mm stops mice from squeezing through, but squirrels are stopped by 25 mm.
 

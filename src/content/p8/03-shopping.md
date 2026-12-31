@@ -4,12 +4,12 @@ Priority: **Now** (week one), **Feb** (ranunculus planter), **Mar** (sweet pea p
 
 | Item | Qty | When | Notes |
 | --- | --- | --- | --- |
-| Raised planters, 180 × 90 cm, 25 cm deep, no base | 4 (2 minimum) — T, R and the two old S planters | T now, R Feb | No extenders. The north sweet-pea planter (50 × 410 cm) is already built |
-| Galvanised welded mesh, 6 mm (¼ inch) | About 20 m² (a 1 m × 20 m roll) | 6 m² now (T base 3 m², T lid 2.5 m²); the rest later | Bases 4 × 3 m², lids for T and R 2 × 2.5 m², cold-frame floor and vents 1 m², tray covers 2 m² (offcuts) |
+| Raised planters, 180 × 50 cm, 25 cm deep, no base | 4 (2 minimum) — T, R and the two old S planters | T now, R Feb | No extenders. The north sweet-pea planter (50 × 410 cm) is already built |
+| Galvanised welded mesh, 6 mm (¼ inch) | About 16 m² (a 1 m × 20 m roll) | 4 m² now (T base 2.6 m², T lid 0.9 m²); the rest later | Bases 4 × 2.6 m², lids for T and R 2 × 0.9 m², cold-frame floor and vents 1 m², tray covers 2 m² (offcuts) |
 | Galvanised garden wire or heavy-duty cable ties | 1 small roll | Now | Joining mesh, overlap 10 cm |
-| Topsoil from the plot | About 0.2 m³ per planter | Now (T) | Dig from the plot |
-| Compost (bulk bags or 100 L bags) | About 0.13 m³ per planter, so about 0.5 m³ for four | T now | Plus compost for pots and trays, below |
-| Horticultural grit | About 0.07 m³ per planter, so about 8 bags of 25 L for four | T now (2 bags) | For drainage |
+| Topsoil from the plot | About 0.11 m³ per planter | Now (T) | Dig from the plot |
+| Compost (bulk bags or 100 L bags) | About 0.08 m³ per planter, so about 0.3 m³ for four | T now | Plus compost for pots and trays, below |
+| Horticultural grit | About 0.04 m³ per planter, so about 7 bags of 25 L for four | T now (2 bags) | For drainage |
 
 ## Protection
 
