@@ -92,8 +92,8 @@ const BEDS: Bed[] = [
   // is east of the planter and clear of the paths; the perennials (4) get the
   // free north-east strip, still on the north edge.
   { n: 1, x: 49.6, y: 20, w: 11.5, h: 16, fill: C.perennials, label: '' },
-  { n: 2, x: 3, y: 5.5, w: 41, h: 5, fill: C.perennials, label: '' },
-  { n: 3, x: 0.4, y: 12.2, w: 45.0, h: 6.8, fill: C.shrubs, label: '', badgeX: 43, badgeY: 14.4 },
+  { n: 2, x: 3, y: 1.2, w: 41, h: 5, fill: C.perennials, label: '' },
+  { n: 3, x: 0.4, y: 8.2, w: 44.6, h: 10.8, fill: C.shrubs, label: '', badgeX: 42.6, badgeY: 10.4 },
   { n: 4, x: 45.4, y: 0.4, w: 31.6, h: 9.0, fill: C.perennials, label: 'Perennials' },
   { n: 5, x: 22, y: 25, w: 13, h: 35, fill: C.roots, label: 'Onions & chives', vertical: true, fontSize: FS.small, labelY: 49.5 },
   { n: 6, x: 45, y: 60, w: 13, h: 61, fill: C.roots, label: 'Carrots and beetroot', vertical: true },
@@ -131,7 +131,7 @@ const PLANTERS = [
  * diagram's own orientation (its 50 cm sides north and south). The compass
  * mark in the top-right corner turns the page's north a quarter to match.
  */
-const SWEET_PEA = { x: 3, y: 5.5, w: 41, h: 5 }
+const SWEET_PEA = { x: 3, y: 1.2, w: 41, h: 5 }
 
 /**
  * Daffodil rows: the bulbs the diagram already shows round the sweet-pea
@@ -140,10 +140,10 @@ const SWEET_PEA = { x: 3, y: 5.5, w: 41, h: 5 }
  */
 const DAFFODIL_ROWS: { x: number; y: number; w: number; h: number }[] = [
   // Round the sweet-pea planter, 10 cm out from its edge on the long sides.
-  { x: 2.0, y: 4.7, w: 42.2, h: 0.6 },
-  { x: 2.0, y: 11.3, w: 42.2, h: 0.6 },
-  { x: 1.4, y: 5.3, w: 0.6, h: 6.0 },
-  { x: 44.2, y: 5.3, w: 0.6, h: 6.0 },
+  { x: 2.0, y: 0.4, w: 42.2, h: 0.6 },
+  { x: 2.0, y: 7.0, w: 42.2, h: 0.6 },
+  { x: 1.4, y: 1.0, w: 0.6, h: 6.0 },
+  { x: 44.2, y: 1.0, w: 0.6, h: 6.0 },
   // Round planters T and R.
   { x: 12.5, y: 127.5, w: 23, h: 14 },
   { x: 45.5, y: 127.5, w: 23, h: 14 },
@@ -152,10 +152,10 @@ const DAFFODIL_ROWS: { x: number; y: number; w: number; h: number }[] = [
 /** Daffodil bulbs on each row, every 15 cm. */
 const RING_DOTS: { x: number; y: number }[] = [
   // Round the sweet-pea planter: the two 410 cm sides and the two short ends.
-  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 5.0 })),
-  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 11.6 })),
-  ...[6.2, 7.3, 8.4, 9.5, 10.6].map((y) => ({ x: 1.7, y })),
-  ...[6.2, 7.3, 8.4, 9.5, 10.6].map((y) => ({ x: 44.5, y })),
+  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 0.7 })),
+  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 7.3 })),
+  ...[1.9, 3.0, 4.1, 5.2, 6.3].map((y) => ({ x: 1.7, y })),
+  ...[1.9, 3.0, 4.1, 5.2, 6.3].map((y) => ({ x: 44.5, y })),
   // Round the peony: bulbs every 15 cm on a 1 m ring.
   ...Array.from({ length: 12 }, (_, i) => {
     const a = (i * 30 * Math.PI) / 180
@@ -375,29 +375,29 @@ export function PlotLayout() {
             at the west, geums ×4 along its south edge, tellima ×2, skimmia ×3
             and hebe ×3 dotted east (the last three are still in the cold
             frame, but this is their bed). */}
-        <circle cx="3.2" cy="17.4" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <circle cx="6.8" cy="17.4" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="1.6" y="14.3" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
+        <circle cx="3.2" cy="16.6" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <circle cx="6.8" cy="16.6" r="1.4" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <text x="1.6" y="12.0" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Genista
         </text>
-        <circle cx="11.0" cy="17.5" r="1.3" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="13.6" y="14.3" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
+        <circle cx="11.0" cy="16.7" r="1.3" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <text x="13.6" y="12.0" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Hydrangea
         </text>
         {[15.6, 17.2, 18.8, 20.4].map((x) => (
-          <circle key={x} cx={x} cy="17.5" r="0.8" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
+          <circle key={x} cx={x} cy="16.7" r="0.8" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
         ))}
-        <text x="29.2" y="14.3" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
+        <text x="29.2" y="12.0" fill={C.ink} fontSize={FS.annotation} textAnchor="start" {...HALO}>
           Geum ×4
         </text>
         {[22.4, 23.4].map((x) => (
-          <circle key={x} cx={x} cy="17.5" r="0.7" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
+          <circle key={x} cx={x} cy="16.7" r="0.7" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
         ))}
         {[26.2, 29.0, 31.8].map((x) => (
-          <circle key={x} cx={x} cy="17.2" r="1.1" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
+          <circle key={x} cx={x} cy="16.5" r="1.1" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
         ))}
         {[34.8, 37.4, 40.0].map((x) => (
-          <circle key={x} cx={x} cy="17.2" r="1.1" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
+          <circle key={x} cx={x} cy="16.5" r="1.1" fill={C.perennials} stroke={C.ink} strokeWidth="0.3" />
         ))}
 
         {/* The peony, in its bed: a daffodil ring outside an allium ring. */}
