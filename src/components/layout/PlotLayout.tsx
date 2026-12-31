@@ -122,8 +122,8 @@ const GUARD_STRIP = { x: 22, y: 60, w: 13, h: 5 }
 
 /** The 2026 planters, now at the south end and the north. */
 const PLANTERS = [
-  { id: 'T', x: 15, y: 130, label: 'Tulips' },
-  { id: 'R', x: 47, y: 130, label: 'Ranunculus' },
+  { id: 'T', x: 12, y: 130, label: 'Tulips' },
+  { id: 'R', x: 50, y: 130, label: 'Ranunculus' },
 ]
 
 /**
@@ -145,8 +145,8 @@ const DAFFODIL_ROWS: { x: number; y: number; w: number; h: number }[] = [
   { x: 1.4, y: 1.0, w: 0.6, h: 6.0 },
   { x: 44.2, y: 1.0, w: 0.6, h: 6.0 },
   // Round planters T and R.
-  { x: 12.5, y: 127.5, w: 23, h: 14 },
-  { x: 45.5, y: 127.5, w: 23, h: 14 },
+  { x: 9.5, y: 127.5, w: 23, h: 14 },
+  { x: 47.5, y: 127.5, w: 23, h: 14 },
 ]
 
 /** Daffodil bulbs on each row, every 15 cm. */
@@ -162,24 +162,24 @@ const RING_DOTS: { x: number; y: number }[] = [
     return { x: 55.5 + 5 * Math.cos(a), y: 27.5 + 5 * Math.sin(a) }
   }),
   // Round planter T.
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 12.5 + i * 3, y: 127.5 })),
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 12.5 + i * 3, y: 141.5 })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 12.5, y })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 35.5, y })),
+  ...Array.from({ length: 8 }, (_, i) => ({ x: 9.5 + i * 3, y: 127.5 })),
+  ...Array.from({ length: 8 }, (_, i) => ({ x: 9.5 + i * 3, y: 141.5 })),
+  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 9.5, y })),
+  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 32.5, y })),
   // Round planter R.
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 45.5 + i * 3, y: 127.5 })),
-  ...Array.from({ length: 8 }, (_, i) => ({ x: 45.5 + i * 3, y: 141.5 })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 45.5, y })),
-  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 68.5, y })),
+  ...Array.from({ length: 8 }, (_, i) => ({ x: 47.5 + i * 3, y: 127.5 })),
+  ...Array.from({ length: 8 }, (_, i) => ({ x: 47.5 + i * 3, y: 141.5 })),
+  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 47.5, y })),
+  ...[129.5, 131.5, 133.5, 135.5, 137.5, 139.5].map((y) => ({ x: 70.5, y })),
 ]
 
 /** The twenty alliums: ten in planter T, five round the peony, five in the gap. */
 const ALLIUMS: { x: number; y: number }[] = [
   // Ten in planter T between the tulips (around the label).
-  ...[20.5, 24, 27.5, 31].map((x) => ({ x, y: 132.3 })),
-  ...[18.5, 22, 25.5, 29].map((x) => ({ x, y: 137.7 })),
-  { x: 16.8, y: 135 },
-  { x: 31.2, y: 135 },
+  ...[17.5, 21, 24.5, 28].map((x) => ({ x, y: 132.3 })),
+  ...[15.5, 19, 22.5, 26].map((x) => ({ x, y: 137.7 })),
+  { x: 14.2, y: 135 },
+  { x: 28.2, y: 135 },
   // Five round the peony: four on a ring between the disc and the daffodils,
   // one below it.
   ...Array.from({ length: 4 }, (_, i) => {
@@ -187,8 +187,9 @@ const ALLIUMS: { x: number; y: number }[] = [
     return { x: 55.5 + 3.7 * Math.cos(a), y: 27.5 + 3.7 * Math.sin(a) }
   }),
   { x: 55.5, y: 31.2 },
-  // Five in the gap between planters T and R (x 35.5-45.5): one column.
-  ...[131, 134, 137, 140, 143].map((y) => ({ x: 40.5, y })),
+  // Five in the soil strip between the main path (ends x45) and planter R's
+  // daffodil row (starts x47.5), i.e. the strip against R.
+  ...[129.6, 132.4, 135.2, 138.0, 140.8].map((y) => ({ x: 46.2, y })),
 ]
 
 /** Guard-plant markers, measured from the drawing. */
@@ -208,6 +209,12 @@ const GUARD_LETTERS: Record<string, string> = {
   allium: 'A',
   mint: 'P',
 }
+
+/** Chives at both ends of planter R (drawn over the planter fill). */
+const PLANTER_GUARDS: { x: number; y: number; k: string }[] = [
+  { x: 51.3, y: 137.9, k: 'chives' },
+  { x: 66.7, y: 137.9, k: 'chives' },
+]
 
 /** Guard-plant markers, at the positions the bible's drawing uses. */
 const GUARDS: { x: number; y: number; k: string }[] = [
@@ -230,8 +237,8 @@ const GUARDS: { x: number; y: number; k: string }[] = [
   { x: 23.0, y: 100.1, k: 'chives' },
   { x: 34.0, y: 92.1, k: 'marigold' },
   { x: 34.0, y: 112.1, k: 'thyme' },
-  { x: 47.0, y: 59.0, k: 'chives' },
-  { x: 53.0, y: 59.0, k: 'chives' },
+  { x: 47.0, y: 62.5, k: 'chives' },
+  { x: 53.0, y: 62.5, k: 'chives' },
   { x: 57.0, y: 76.1, k: 'thyme' },
   { x: 57.0, y: 96.1, k: 'chives' },
   { x: 57.0, y: 116.1, k: 'thyme' },
@@ -245,8 +252,6 @@ const GUARDS: { x: number; y: number; k: string }[] = [
   { x: 65.0, y: 120.1, k: 'chives' },
   { x: 20.5, y: 12.5, k: 'thyme' },
   { x: 59.5, y: 12.5, k: 'marigold' },
-  { x: 48.5, y: 134.6, k: 'chives' },
-  { x: 63.5, y: 134.6, k: 'chives' },
   { x: 49.0, y: 152.6, k: 'thyme' },
   { x: 54.0, y: 152.6, k: 'thyme' },
   { x: 59.0, y: 152.6, k: 'thyme' },
@@ -448,6 +453,11 @@ export function PlotLayout() {
               {p.label}
             </text>
           </g>
+        ))}
+
+        {/* Guard plants that sit inside a planter, drawn on top of its fill. */}
+        {PLANTER_GUARDS.map((g) => (
+          <GuardDot key={`${g.k}-${g.x}-${g.y}`} x={g.x} y={g.y} k={g.k} />
         ))}
 
         {/* The twenty alliums: ten in planter T (so after the planter fill),
