@@ -10,14 +10,14 @@
 | Ranunculus 'Amandine Pastel Pink' ×25 | Corm | Tender perennial | Yes* | **On track** both batches |
 | Ranunculus pink ×50 | Corm | Tender perennial | Yes* | **On track** both batches |
 | Ranunculus asiaticus ×1 | Corm | Tender perennial | Yes* | **On track** |
-| Allium ×10 (sherberty type) | Bulb | Perennial | Yes | **On track** if a late variety |
-| Peony 'Peach-a-Licious' | Plant (already in) | Herbaceous perennial | Yes | **Borderline** year one: one bloom, buds for the vase from 20 May |
-| Tellima grandiflora ×2 | Plant (in the frame) | Semi-evergreen perennial | Yes | **On track** from mid-May |
+| Allium ×20 (10 in planter T; 5 'sherberty' round the peony; 5 between T and R) | Bulb | Perennial | Yes | **On track** if a late variety |
+| Peony 'Peach-a-Licious' | Plant (Itoh peony, already in) | Intersectional (Itoh) peony | Yes | **Borderline** year one: one bloom, buds for the vase from 20 May |
+| Tellima grandiflora ×2 | Plant (in the frame) | Herbaceous perennial (deciduous) | Yes | **On track** from mid-May |
 | Stock 'Antique Rose' ✓ | Seed | Half-hardy annual | No | **On track** sow now + Feb backup |
 | Stock 'Champagne' ✓ | Seed | Half-hardy annual | No | **On track** sow now + Feb backup |
 | Stock 'White' ✓ | Seed | Half-hardy annual | No | **On track** sow now + Feb backup |
 | Sweet peas ×40: 'Muse', 'Fire & Ice', 'High Scent' ✓ | Seed | Hardy annual | No | **On track** |
-| Sweet peas ×34: 'Spring Sunshine' ✓ | Seed (assumed) | Hardy annual | No | **On track** may start slightly earlier |
+| Sweet peas 'Spring Sunshine' Lt Blue, Champagne, Nancy ×34 | Seed (new packet) | Hardy annual | No | **On track** (early-flowering series; autumn-sown with the other 40) |
 | Larkspur 'Pretty Pink' | Seed | Hardy annual | No | **Borderline** starts late May |
 | Clarkia 'May Blossom' | Seed | Hardy annual | No | **Borderline** starts late May |
 | Orlaya grandiflora | Seed | Hardy annual | No | **On track** |
@@ -36,10 +36,10 @@
 | Lunaria 'Fine Mixed' | Seed | Biennial | No | **Not in time** flowers spring 2028 |
 | Geum 'Cosmopolitan' ×4 (9 cm pots, already in) | Plant | Perennial | Yes | **On track** |
 | Gladiolus byzantinus 'White' ×6 | Corm (coming) | Perennial | Yes | **Borderline**: June, not May |
-| Iris 'Dreaming Green' ×6 | Rhizome (coming) | Perennial | Yes | **Borderline**: late May at best, usually June |
+| Iris sibirica 'Dreaming Green' ×6 | Rhizome (coming) | Siberian iris (perennial) | Yes | **Borderline**: June–July, midsummer |
 | Salvia viridis 'White Swan' | Seed (new packet) | Hardy annual | No | **Borderline**: bracts from late June |
-| Sweet pea 'Spring Sunshine' Lt Blue, Champagne, Nancy | Seed (new packet) | Hardy annual | No | **Borderline**: June onward |
 | Snapdragon 'Snapstar' White, Pink F1 | Seed (new packet) | Half-hardy annual | No | **Borderline**: from June |
 | Stock 'Stox' Champagne, Rose Pink | Seed (new packet) | Half-hardy annual | No | **Borderline**: from June |
-| Statice 'Suworowii' Lilac | Seed (new packet) | Half-hardy annual | No | **Not in time**: August, for drying |
+| Stock 'Mammoth Excelsior' ×2 | Plant (in the frame) | Half-hardy annual/biennial | No | **Borderline**: late May–June, scented |
+| Statice 'Suworowii' Lilac | Seed (new packet) | Half-hardy annual | No | **Not in time**: July–September, for drying |
 | "Phenomena … the brick" | ? | ? | ? | **Unknown** |

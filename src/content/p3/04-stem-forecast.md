@@ -20,6 +20,6 @@ Built from the "Stems on 30 May" line of each plant card. The **card estimate** 
 
 **Eucalyptus foliage** is planted out 15 to 20 May but wanted from 25 May. Cut it lightly or buy larger plants.
 
-**Not forecast:** scabiosa, Didiscus, Iceland poppies, clary sage, Achillea and Lunaria (all gambles or later), lemon bergamot foliage and mint (no plant count). The gladiolus, Greek iris, snapdragons, Stox stocks, statice Suworowii and the Spring Sunshine sweet pea seed are June-onward flowers and do not count towards 30 May either.
+**Not forecast:** scabiosa, Didiscus, Iceland poppies, clary sage, Achillea and Lunaria (all gambles or later), lemon bergamot foliage and mint (no plant count). The gladiolus, Siberian iris 'Dreaming Green', snapdragons, Stox and Mammoth Excelsior stocks, and statice Suworowii are late-May onward flowers and do not count towards 30 May either.
 
 **What is missing:** how many stems the wedding needs. Tell me the list (bouquets, buttonholes, table arrangements, anything else) and I will compare it with these figures by colour and by date.

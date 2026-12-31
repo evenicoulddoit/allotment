@@ -10,8 +10,8 @@
 
 6. **Autumn sowing is the single biggest lever for May flowers.** Hardy annuals sown in October and November flower 4–6 weeks earlier than spring sowings. You are at the late end of the window, so sow this week.
 
-7. **Your cold frame holds about 18 trays, and it is nearly full by 10 March** (17.5 of 18). It runs on a schedule: the [tray ledger](#/p3/cold-frame) shows what occupies it and when, and what to drop first if it overflows.
+7. **Your cold frame holds about 18 trays, and it is over capacity by 10 March** (20 of 18). It runs on a schedule: the [tray ledger](#/p3/cold-frame) shows what occupies it and when, and what to drop first if it overflows.
 
 8. **Back-up plans are built in.** Every wedding flower has a second batch, a later sowing, or a cold-store trick so that no single failure empties the buckets.
 
-9. **Ten new plants and a packet of new seed arrived after the plan was drawn.** They are in [Part 2](#/p2/wedding) and on the [plot](#/p4/layout). Five are already in the ground: two genistas, a hydrangea, a peony and four geums. Three are still in the cold frame: skimmia ×3, hebe ×3 and tellima ×2. Two are still to come: gladiolus ×6 and Greek iris ×6. The new seed (snapdragons, stock Stox, clary sage, statice Suworowii and three Spring Sunshine sweet peas) flowers from June, so it fills the gap after the wedding.
+9. **Eight new plants, ten pots and a packet of new seed arrived after the plan was drawn.** They are in [Part 2](#/p2/wedding) and on the [plot](#/p4/layout). Eight are already in the ground: two genistas, a hydrangea, a peony 'Peach-a-Licious' and four geums. Ten pots are in the cold frame awaiting planting: skimmia ×3, hebe ×3, tellima ×2 and two 'Mammoth Excelsior' column stocks. Two lots are still to come: gladiolus ×6 corms and Siberian iris 'Dreaming Green' ×6 rhizomes. The new seed (snapdragons, stock Stox, clary sage and statice Suworowii) flowers from June, so it fills the gap after the wedding; the three Spring Sunshine sweet-pea packets are autumn-sown with the other 40.

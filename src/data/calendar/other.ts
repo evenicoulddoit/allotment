@@ -30,7 +30,7 @@ export const OTHER: ChartPlant[] = [
     note: "bed 3, west edge",
     spans: [
       { job: 'plantout', from: '10-29', to: '11-15', note: "already in the ground" },
-      { job: 'harvest', from: '05-01', to: '06-15', note: "sprays for cutting" },
+      { job: 'harvest', from: '04-15', to: '05-31', note: "sprays for cutting (species dependent)" },
     ],
   },
   {
@@ -69,6 +69,15 @@ export const OTHER: ChartPlant[] = [
     ],
   },
   {
+    id: 'stock-mammoth',
+    name: "Stock 'Mammoth Excelsior' ×2",
+    note: "plants in the cold frame, for bed 5",
+    spans: [
+      { job: 'plantout', from: '03-15', to: '05-15', note: "harden off, plant out after the frost" },
+      { job: 'harvest', from: '05-20', to: '07-31', note: "scented column spikes" },
+    ],
+  },
+  {
     id: 'gladiolus',
     name: "Gladiolus byzantinus 'White' ×6",
     note: "corms, bed 7 south end",
@@ -79,11 +88,11 @@ export const OTHER: ChartPlant[] = [
   },
   {
     id: 'iris-dreaming-green',
-    name: "Iris 'Dreaming Green' ×6",
+    name: "Iris sibirica 'Dreaming Green' ×6",
     note: "rhizomes, bed 7 south end",
     spans: [
-      { job: 'plantout', from: '03-01', to: '04-30', note: "divide and plant out (or on arrival)" },
-      { job: 'harvest', from: '05-15', to: '06-30' },
+      { job: 'plantout', from: '03-01', to: '04-30', note: "2.5 cm deep in moist soil (or on arrival)" },
+      { job: 'harvest', from: '06-01', to: '07-31', note: "midsummer" },
     ],
   },
   {
@@ -99,13 +108,12 @@ export const OTHER: ChartPlant[] = [
   {
     id: 'sweet-pea-spring-sunshine',
     name: "Sweet peas, Spring Sunshine (3)",
-    note: "new seed — Lt Blue, Champagne, Nancy",
+    note: "new seed — Lt Blue, Champagne, Nancy; early-flowering series",
     spans: [
-      { job: 'sow', from: '03-01', to: '03-15', note: "sow in the frame for the June gap" },
-      { job: 'potup', from: '04-01', to: '04-15' },
-      { job: 'harden', from: '05-01', to: '05-15' },
-      { job: 'plantout', from: '05-15', to: '05-31' },
-      { job: 'harvest', from: '06-15', to: '08-31' },
+      { job: 'sow', from: '10-29', to: '11-10', note: "sow with the other sweet peas" },
+      { job: 'harden', from: '03-15', to: '03-24' },
+      { job: 'plantout', from: '03-25', to: '04-05' },
+      { job: 'harvest', from: '05-10', to: '07-15', note: "may start earlier" },
     ],
   },
   {

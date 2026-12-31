@@ -36,18 +36,21 @@ export const FRAME_ROWS: FrameRow[] = [
   { label: 'Dahlias ×7 in 3 L pots', values: [null, null, null, null, 2, 2, 2] },
   { label: 'Onion seedlings, hardening off', values: [null, null, null, null, 1, null, null] },
   { label: 'Tender plants, hardening off', values: [null, null, null, null, null, 3, 6] },
-  { label: 'New pot plants: skimmia ×3, hebe ×3, tellima ×2 (9 cm pots)', values: [1, 1, 1, 1, null, null, null] },
+  {
+    label: 'New pot plants: skimmia ×3, hebe ×3, tellima ×2, stock ×2 (9 cm pots)',
+    values: [1.5, 1.5, 1.5, 1.5, null, null, null],
+  },
   { label: 'New seed: snapdragon, stock Stox, clary sage', values: [null, null, 0.5, 1, 1, null, null] },
-  { label: 'New seed: statice Suworowii, Spring Sunshine', values: [null, null, null, null, 0.5, 1, 1] },
+  { label: 'New seed: statice Suworowii', values: [null, null, null, null, 0.5, 0.5, 0.5] },
 ]
 
-export const TOTALS = [15, 15, 18, 19.5, 8.5, 10.5, 16.5]
+export const TOTALS = [15.5, 15.5, 18.5, 20, 8.5, 7, 10]
 
-/** Index of the fullest snapshot (10 March, 19.5 of 18 — over capacity, see the note under the table). */
+/** Index of the fullest snapshot (10 March, 20 of 18 — over capacity, see the note under the table). */
 export const PEAK_INDEX = TOTALS.indexOf(Math.max(...TOTALS))
 
 export const OVERFLOW_ADVICE =
-  'The frame is fuller now (19.5 of 18 in mid-March). If it fills: drop the gambles first (1.5 trays), then raise Primo II cabbage on a windowsill, and move the new pots outside once hardened.'
+  'The frame is fuller now (20 of 18 in mid-March). If it fills: drop the gambles first (1.5 trays), then raise Primo II cabbage on a windowsill, and move the new pots outside once hardened.'
 
 export const NEEDS_WARMTH =
   'Still needs a windowsill or propagator: onions, Didiscus, peppers, eucalyptus, scabiosa main sowing, rudbeckia, statice, lemon bergamot, lavender, tomatoes, helichrysum, basil, the new snapdragon seed.'

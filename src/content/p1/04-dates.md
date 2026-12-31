@@ -5,7 +5,7 @@
 | Late Nov (approx.) | First frosts. Cold frame lid and fleece go on. |
 | Early Jan 2027 | Plant second half of tulips (3–10 Jan) — about 20 are in, 30 to go. Sow Didiscus late Jan. |
 | Late Feb 2027 | Pot up second half of ranunculus. Main spring sowing begins. |
-| March 2027 | New seed: sow snapdragon 'Snapstar', clary sage 'White Swan' and the three Spring Sunshine sweet peas. Pot on the skimmia, hebe and tellima; harden them off; plant out. Plant the iris 'Dreaming Green' rhizomes (to April). The one strawberry arrives: plant at once. Plant out autumn-sown seedlings (15–25 Mar) and sweet peas (25 Mar–5 Apr, 48 on the plot). |
+| March 2027 | New seed: sow snapdragon 'Snapstar' and clary sage 'White Swan' (the three Spring Sunshine sweet peas were sown in October with the other sweet peas). Pot on the skimmia, hebe, tellima and Mammoth Excelsior stocks; harden them off; plant out. Plant the Siberian iris 'Dreaming Green' rhizomes 2.5 cm deep in moist soil (to April). The one strawberry arrives: plant at once. Plant out autumn-sown seedlings (15–25 Mar) and sweet peas (25 Mar–5 Apr, 48 on the plot). |
 | Mid-April | Average last frost. Harden off, plant out. |
 | 9–16 May | Pull early tulips for cold storage. |
 | 20–25 May | Peony: cut at coloured-bud stage. Tellima spires begin. |

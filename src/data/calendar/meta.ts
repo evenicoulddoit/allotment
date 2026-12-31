@@ -110,8 +110,8 @@ export const PLANTS_BY_GROUP: Record<GroupId, ChartPlant[]> = Object.fromEntries
 export const MONTH_NOTES: Record<string, string[]> = {
   '2026-10': [
     'Tulips: lay mesh flat over the bed straight after planting and peg it every 20 cm.',
-    'New pots in the ground: genistas ×2, hydrangea, skimmia ×3, hebe ×3, tellima ×2. Water them weekly through the winter if the ground is dry.',
-    'Gladiolus ×6 and Greek iris ×6 are coming: plant the gladiolus corms 10 cm deep on arrival, the iris rhizomes with their tops showing.',
+    'New pots: genistas ×2 and hydrangea in the ground; skimmia ×3, hebe ×3, tellima ×2 and the two Mammoth Excelsior stocks in the cold frame. Water the planted ones weekly through the winter if the ground is dry.',
+    "Gladiolus ×6 and Siberian iris 'Dreaming Green' ×6 are coming: plant the gladiolus corms 10 cm deep on arrival; the iris rhizomes 2.5 cm deep in moist soil.",
     'Alliums and chives: fleece or fine mesh over them. Leaf miner flies in Oct and Nov.',
     'Cold frame: line the base with 6 mm mesh, close every gap, mesh over each tray.',
     'Tulip batch 2: store in a lidded tin at 5 to 9 °C. Check weekly for mould.',
@@ -140,6 +140,7 @@ export const MONTH_NOTES: Record<string, string[]> = {
     'Netting up for larkspur, stocks and cornflower.',
     'Fleece alliums and chives again (leaf miner, Mar and Apr).',
     'Clarkia: pinch at 10 to 15 cm. Larkspur pinch is optional.',
+    "Pot on the skimmia, hebe, tellima and Mammoth Excelsior stocks and start hardening them off; plant the Siberian iris rhizomes 2.5 cm deep in moist soil.",
   ],
   '2027-04': [
     'Fleece tender plants on frosty nights until May.',
@@ -148,9 +149,9 @@ export const MONTH_NOTES: Record<string, string[]> = {
     'Snapdragon and stock Stox seedlings in the frame: pot up and harden off ready for late May.',
   ],
   '2027-05': [
-    'Plant out the new seed (snapdragons, stock Stox, clary sage) once the frost has gone.',
-    'Peony: cut 20–25 May at coloured-bud stage; pale doubles bruise, so handle them gently.',
-    'Gladiolus and iris: bud spikes open June, so their foliage is the May contribution.',
+    'Plant out the new seed (snapdragons, stock Stox, clary sage) and the overwintered pots once the frost has gone.',
+    'Peony: cut 20–25 May at coloured-bud stage; the peach doubles bruise, so handle them gently.',
+    "Gladiolus and Siberian iris 'Dreaming Green': their spikes open from late May to July, so foliage is the May contribution.",
     'Clear the fridge of fruit. Clean buckets and snips. Shade cloth ready.',
     '29 May evening: take tulips out, re-cut 2 cm, stand in cold water.',
     '30 May harvest day: cut early, sear poppy stems, condition cool and dark.',

@@ -30,13 +30,13 @@ Priority: **Now** (week one), **Feb** (ranunculus planter), **Mar** (sweet pea p
 
 | Item | Qty | When | Notes |
 | --- | --- | --- | --- |
-| Root trainers | About 144 cells (about 4–5 trays of 32) | Now | 74 sweet peas (48 for the plot, 26 for your garden), 40 nigella, 30 Bridal Silk poppy. The three Spring Sunshine packets can go straight into 9 cm pots in March instead |
+| Root trainers | About 144 cells (about 4–5 trays of 32) | Now | 74 sweet peas (48 for the plot, 26 for your garden), 40 nigella, 30 Bridal Silk poppy. All 34 Spring Sunshine seed are sown with the other sweet peas; a March sowing in 9 cm pots is the back-up |
 | Module or cell trays (24-cell) and plug trays | Enough for the rest of the ledger, about 8 trays | Now | Your cold frame holds 18 tray-equivalents |
 | Multi-purpose compost, seed compost and gritty mix for ranunculus | About 150 L in total, plus 20 L for ranunculus | Now | Estimate. Dahlia 3 L pots need about 21 L more in March |
 | Vermiculite | 1 small bag | Now | Dusting over Iceland poppy seed |
 | Fine sand | 1 small bag | Now | Mixed with Bridal Silk poppy seed |
 | Canes, 2.4 m | 48 | March | Sweet peas in the north planter (one plant per cane). Spares for the dahlias are separate (7 stakes, 1.2 m) |
-| 9 cm pots for the new seed | About 60 | February | Snapdragon, stock Stox, clary sage, statice Suworowii and the Spring Sunshine sweet peas |
+| 9 cm pots for the new seed | About 60 | February | Snapdragon, stock Stox, clary sage and statice Suworowii |
 | Small mesh squares for the gladiolus corms | 1 m² of 25 mm mesh | On arrival | Peg it flat over the corms — squirrels dig fresh corms |
 | Twine, or pea and bean netting | About 8 m of netting, or one ball of twine | March | |
 | Lidded metal tin | 1 | Now | Tulip batch 2. You may already own one |

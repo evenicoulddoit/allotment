@@ -40,8 +40,9 @@ export const FLOWERS_TOTAL = { card: 1574, cautious: 880 }
 export const NOT_FORECAST = [
   'Scabiosa', 'Didiscus', 'Iceland poppies', 'Clary sage',
   'Achillea', 'Lunaria', 'Lemon bergamot foliage', 'Mint',
-  "Gladiolus (June)", "Iris 'Dreaming Green' (June)", 'Snapdragon (June)',
-  "Stocks 'Stox' (June)", "Statice 'Suworowii' (August)",
-  'New sweet pea seed (June)', 'Hydrangea (summer)',
+  "Gladiolus (June)", "Iris sibirica 'Dreaming Green' (June–July)", 'Snapdragon (June)',
+  "Stocks 'Stox' (June)", "Stock 'Mammoth Excelsior' (late May–June)",
+  "Statice 'Suworowii' (July–September)",
+  'Hydrangea (summer)',
   'Skimmia, hebe and genista (not May)',
 ]

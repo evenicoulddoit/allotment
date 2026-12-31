@@ -18,8 +18,8 @@
 
 - **Quantities:** you gave counts for bulbs and a few flowers. For everything else, each card suggests a target plant number.
 
-- **The new list (October 2026):** read from the "new plants" PDF and your diagram. Already in the ground: 2 genistas (1 l pots), 1 hydrangea (1 l), 1 peony 'Peach-a-Licious' and 4 geums (9 cm pots). In the cold frame awaiting planting: skimmia ×3 (in bud), hebe pimeleoides ×3 and tellima grandiflora ×2. Still to come: gladiolus byzantinus 'White' ×6 corms and iris 'Dreaming Green' ×6 rhizomes. New seed: clary sage 'White Swan', three Spring Sunshine sweet peas (Lt Blue, Champagne, Nancy), snapdragon 'Snapstar' F1 in white and pink, stock 'Stox' in Champagne and Rose Pink, and statice 'Suworowii' Lilac. One strawberry is arriving, not twenty.
+- **The new list (October 2026):** read from the "new plants" PDF and your diagram. Already in the ground: 2 genistas (1 l pots), 1 hydrangea (1 l), 1 peony 'Peach-a-Licious' (an Itoh peony) and 4 geums (9 cm pots). In the cold frame awaiting planting: skimmia ×3 (in bud), hebe pimeleoides ×3, tellima grandiflora ×2 and 2 Mammoth Excelsior column stocks. Still to come: gladiolus byzantinus 'White' ×6 corms and Iris sibirica 'Dreaming Green' ×6 rhizomes. New seed: clary sage 'White Swan', three Spring Sunshine sweet peas (Lt Blue, Champagne, Nancy), snapdragon 'Snapstar' F1 in white and pink, stock 'Stox' in Champagne and Rose Pink, and statice 'Suworowii' Lilac. One strawberry is arriving, not twenty.
 
-- **The alliums:** ten in total. Five were planted in planter T as one of its guards; five more came with the new list — at the peony and in the gap between planters T and R.
+- **The alliums:** twenty in total. Ten were already planned for planter T as one of its guards; ten more came with the new list — five 'sherberty' alliums planted round the peony, and five in the strip between planters T and R (shown on the diagram).
 
 - **The daffodils:** all planted, in rows round the sweet-pea planter, round the peony, and round planters T and R. The swathes on your diagram are the whole stock.

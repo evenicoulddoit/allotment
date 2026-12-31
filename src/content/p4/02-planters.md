@@ -2,7 +2,7 @@ Four in total (2 minimum), 1 needed immediately, no extenders. Planter size 180 
 
 | Planter | Buy by | Holds | Guards mixed in | After the wedding |
 | --- | --- | --- | --- | --- |
-| **T: tulips** | Now (plant by about 20 Nov) | About 20 tulips have gone in; about 30 are still to plant, at about 8 × 10 cm. Batch 1 in one half now, batch 2 in the other half in January. | Five alliums in the planter, and five more in the strip between T and R. Daffodils in the ground ring round the planter. | June: 8 'Red Kalibo' cabbages with marigolds. |
+| **T: tulips** | Now (plant by about 20 Nov) | About 20 tulips have gone in; about 30 are still to plant, at about 8 × 10 cm. Batch 1 in one half now, batch 2 in the other half in January. | Ten alliums in the planter, and five more in the strip between T and R. Daffodils in the ground ring round the planter. | June: 8 'Red Kalibo' cabbages with marigolds. |
 | **R: ranunculus** | Mid-February (plant out 15 Mar) | All 79 corms at about 13 cm. Batch 1 first, batch 2 in early April. | Chives at both ends, thyme at the corners; the five alliums in the strip against it; the daffodil ring round it. | June: late carrots and beetroot under insect mesh. |
 | **North planter: sweet peas** (already built) | — | 48 plants, one per cane every 15 cm in the 50 × 410 cm planter. The other 26 sown plants go to your garden. | The daffodil row round the planter. No chives or onions within a metre. | Pull in late July; green manure or winter salads. |
 

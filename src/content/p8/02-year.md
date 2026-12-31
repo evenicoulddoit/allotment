@@ -40,14 +40,14 @@ Tick these off through the year. The dates match the [calendar tables](#/p3/cale
 ## March
 
 - [ ] 1–15 March: sow cabbage 'Primo II'. 1 March–15 April: sow chives and thyme. 10–25 March: sow tomatoes
-- [ ] March: sow the new seed — stock 'Stox' (Champagne, Rose Pink), clary sage 'White Swan' and the three Spring Sunshine sweet peas. Late March: statice Suworowii
-- [ ] March: pot on the skimmia, hebe and tellima; start hardening them off; plant out after the last frost
+- [ ] March: sow the new seed — stock 'Stox' (Champagne, Rose Pink), clary sage 'White Swan'. Late March: statice Suworowii (the three Spring Sunshine packets were sown with the other sweet peas in October)
+- [ ] March: pot on the skimmia, hebe, tellima and Mammoth Excelsior stocks; start hardening them off; plant out after the last frost
 - [ ] 5–14 March: harden off the autumn-sown annuals and ranunculus batch 1
 - [ ] 15–25 March: plant out the autumn-sown hardy annuals, stocks batch 1 and Bridal Silk poppy (hardened off) into bed 7 and bed 5. Plant out ranunculus batch 1 into planter R and the Iceland poppies and clary sage (by 31 March)
 - [ ] From 20 March: sow carrots and beetroot direct. Repeat every 3–4 weeks
 - [ ] 15 March–15 April: sow marigold and helichrysum. 15 March onwards: sow candytuft direct
 - [ ] 15–24 March: harden off sweet peas. The north planter is already built — just fit the canes. 25 March–5 April: plant out sweet peas, one plant per cane every 15 cm (48 in all)
-- [ ] Plant the iris 'Dreaming Green' ×6 rhizomes (March–April): half above the soil, leaves fanned south
+- [ ] Plant the Iris sibirica 'Dreaming Green' ×6 rhizomes (March–April, or on arrival): 2.5 cm deep in moist soil, 45–60 cm apart, sun or part shade
 - [ ] 25 March–5 April: plant out sweet peas, one plant per cane every 15 cm, in the north planter; 24 Spring Sunshine and 24 of the others. The other 26 go to your garden
 - [ ] The one strawberry arrives: plant at once (by 31 March), net it; peg runners into pots for next year
 - [ ] Apply slug nematodes once soil is above 5 °C

@@ -1,7 +1,7 @@
 | Guard | Beside | Notes |
 | --- | --- | --- |
 | Daffodils | Round the sweet-pea planter, the peony, and planters T and R | Strongest effect on the plot. Every 15 cm, 10 to 15 cm deep. All the daffodils are planted: four rows in all. |
-| Alliums | Planter T (5) and the strip between T and R (5) | One stem a bulb, and a living fence against mice. The five round the peony sit inside its daffodil ring. |
+| Alliums | Planter T (10), the strip between T and R (5) and round the peony (5) | One stem a bulb, and a living fence against mice. The five round the peony sit inside its daffodil ring. |
 | Chives | Carrots, the strawberry, ranunculus, brassica guard strip | Never within a metre of sweet peas — which now means keep them away from the north planter. Fleece in Oct–Nov and Mar–Apr (leaf miner). |
 | Thyme, rosemary, sage | Cabbages, carrots, the strawberry, the sweet-pea planter's south end | Partial effect on egg-laying butterflies. |
 | Mint, applemint | Beside the brassica block | Sunk pots only, never side by side (they hybridise). |

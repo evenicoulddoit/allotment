@@ -18,7 +18,7 @@ export const WEDDING_A: PlantCard[] = [
         'Not applicable (direct sown, or module or bought plant straight to its final place).',
       pinch: 'Not applicable.',
       plantout:
-        'Plant in final position, planter T: 105 bulbs (95 plus 10 insurance) at about 8 × 10 cm, with 5 of your 10 alliums between them. In open ground use a bed with sharp drainage (add 3 cm grit around bulbs on clay).',
+        'Plant in final position, planter T: 105 bulbs (95 plus 10 insurance) at about 8 × 10 cm, with your 10 alliums between them. In open ground use a bed with sharp drainage (add 3 cm grit around bulbs on clay).',
       support:
         "None. Late doubles ('Mount Tacoma', 'Beachberry') have heavy heads: one layer of netting at 30 cm if the site is windy.",
       protect:
@@ -76,12 +76,12 @@ export const WEDDING_A: PlantCard[] = [
     verdictNote: 'if a late variety',
     rows: {
       glance: 'On track if a late-flowering variety. Bulb. Perennial.',
-      sow: '29 Oct to mid-Nov, 10–15 cm deep (3× bulb height), pointed end up. You have 10 bulbs: all in planter T between the tulips (buy more only if you want a ground ring; daffodils already ring the planters).',
+      sow: '29 Oct to mid-Nov, 10–15 cm deep (3× bulb height), pointed end up. You have 20 bulbs: the 10 from the first plan go in planter T between the tulips; the 5 ‘sherberty’ alliums are already round the peony; 5 more go in the strip between T and R.',
       potup:
         'Not applicable (direct sown, or module or bought plant straight to its final place).',
       pinch: 'Not applicable.',
       plantout:
-        'Final position. About 20 cm apart (planter T holds the tulips and 5 alliums; the other 5 alliums are in the strip between T and R and round the peony), full sun, free-draining.',
+        'Final position. About 20 cm apart (10 in planter T with the tulips, 5 round the peony inside its daffodil ring, 5 in the strip between T and R), full sun, free-draining.',
       support: 'None for stems under 90 cm. Tall ones: link stakes with string.',
       protect:
         'Rodent-proof (toxic to them). Fleece or fine mesh in Oct–Nov and Mar–Apr against allium leaf miner.',
@@ -169,7 +169,7 @@ export const WEDDING_A: PlantCard[] = [
     verdictNote: 'may start slightly earlier',
     rows: {
       glance:
-        'On track. Hardy annual, legume. Assumed to be seed. An early-flowering series (one supplier lists "very early flowering", April to June, for the mix; the UK supplier gives no flowering date).',
+        'On track. Hardy annual, legume. Assumed to be seed. An early-flowering series: bred to initiate blooms at about 10 hours of daylight, 2–4 weeks earlier than most sweet peas (one supplier lists "very early flowering"; an RHS-linked supplier gives May–September from an autumn sowing).',
       sow: 'Same as the other sweet peas: 29 Oct–10 Nov, 1 seed per root trainer, 2.5 cm deep, in the frame under mesh. Suppliers give 14–21 days to germinate. Check the packet for sowing advice.',
       potup: 'Not applicable (root trainer to planter).',
       pinch: 'At 2–3 pairs of true leaves (Dec–Jan).',

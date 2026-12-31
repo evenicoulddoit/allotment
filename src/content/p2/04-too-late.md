@@ -10,6 +10,6 @@ Five plants on the wedding list cannot realistically reach 30 May from seed sown
 | Iceland poppies (both) | Packet windows (Apr–Jun, May–Jul) assume the packet's own sowing time. Ideal sowing is June–September for flowers the following spring; an end-October sowing gives small plants into winter. | Now a gamble, not a red cross: sow now, plant out 15–31 Mar, expect 0 to 1 stem a plant by 30 May and flowers mainly June onward. |
 | Lemon bergamot | Flowers July–September. | Use the lemon-scented foliage on 30 May. |
 | Gladiolus byzantinus 'White' | June–July, whatever the sowing date. | The iris and the dahlias hold the same June slot. |
-| Iris 'Dreaming Green' | June, and a first-year rhizome may not flower at all. | Cut the foliage; the peony is the late-May substitute. |
-| Statice 'Suworowii' Lilac | August: a drying crop. | Cut the lime-green flowers fresh in July. |
-| The new seed (snapdragon, stock Stox, clary sage, Spring Sunshine sweet peas) | These are June-onward flowers. Sown now they flower from June, not May. | They fill the gap after the wedding; the autumn-sown 48 sweet peas and the tulips still carry 30 May. |
+| Iris sibirica 'Dreaming Green' | June–July, and a first-year rhizome may not flower at all. | Cut the foliage; the peony is the late-May substitute. |
+| Statice 'Suworowii' Lilac | July–September: a drying crop. | Cut the lilac spikes fresh in July. |
+| The new seed (snapdragon, stock Stox, clary sage) | These are June-onward flowers. Sown now they flower from June, not May. | They fill the gap after the wedding; the autumn-sown 74 sweet peas and the tulips still carry 30 May. |

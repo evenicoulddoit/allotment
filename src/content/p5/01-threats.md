@@ -5,12 +5,12 @@ Mice, voles, squirrels and pigeons are the four things most likely to cost you f
 | Mice and voles | Tulip and ranunculus bulbs/corms, sweet pea and poppy seed, stored bulbs, the strawberry | Oct–Mar, then Jun–Jul for fruit | Wire mesh over beds, mouse-proof frame, snap traps in tunnels, no hiding places |
 | Grey squirrels | Newly planted tulip bulbs, sweet pea seedlings, the strawberry, the new gladiolus corms | Oct–Dec, spring | Mesh lid pegged flat over bulbs, plant 10–15 cm deep in planters (15–20 cm in open ground); mesh over the gladiolus corms |
 | Rats | Anything near compost, spilled seed or food waste. Chew through plastic netting | All year | Tidy plot, no food waste, closed compost bin, tell the site rep, traps |
-| Wood pigeons | Cabbage, young sweet peas, brassica seedlings, stocks (old and new 'Stox') | Autumn–spring | Net on hoops over brassicas and seed beds |
+| Wood pigeons | Cabbage, young sweet peas, brassica seedlings, stocks (old, 'Stox' and Mammoth Excelsior) | Autumn–spring | Net on hoops over brassicas and seed beds |
 | Slugs and snails | Ranunculus shoots, dahlias, sweet peas, beetroot, cabbage seedlings, stocks, the new iris shoots, tellima | Mar–Jun, and mild autumn nights | Nematodes from March, night patrols, raised seedlings, spare plants |
 | Carrot fly | Carrots | May–Jun, Aug–Sep | Mesh barrier 60–80 cm high, thin sowing, never thin in daytime |
 | Cabbage white caterpillars, root fly | Both cabbages, stocks | May–Sep | Insect mesh (1.3 mm or finer) on hoops, root-fly collars |
 | Flea beetle | Stocks (including the new 'Stox'), Thlaspi, Lunaria, candytuft, cabbage seedlings | Apr–Jun | Fine mesh (0.8 mm) or fleece, keep seedlings watered |
-| Allium leaf miner, onion fly | Onions, chives, allium ×10 | Oct–Nov and Mar–Apr (miner), Apr–Jun (fly) | Fleece or fine mesh in those windows, including round the peony and the T–R strip |
+| Allium leaf miner, onion fly | Onions, chives, allium ×20 | Oct–Nov and Mar–Apr (miner), Apr–Jun (fly) | Fleece or fine mesh in those windows, including round the peony and the T–R strip |
 | Aphids | Sweet peas, stocks, dahlias, cabbages, snapdragons | Apr–Jul | Hoverfly flowers (nigella, orlaya, marigold), squirt off, soft soap |
 | Birds | The strawberry, ripening peppers, seedlings, peony buds | May–Jul | Net over the strawberry; bud guards on the peony |
 | Blight | Tomatoes | Jul–Sep | Space plants, strip lower leaves, rain cover if you can |
