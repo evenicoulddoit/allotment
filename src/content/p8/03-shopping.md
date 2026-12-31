@@ -21,9 +21,9 @@ Priority: **Now** (week one), **Feb** (ranunculus planter), **Mar** (sweet pea p
 | Insect mesh | 0.8 mm holes (stops flea beetle, cabbage fly, carrot fly, leaf miner), 2 m × 15 m | March | Covers bed 5 (brassicas), bed 6 (carrots), bed 5 (onions); 1.3 mm would do for carrot fly and cabbage white only |
 | Hoops | About 26, 50–60 cm tall, to span 1.3 m beds | March | 20 for beds 2, 5, 6; 6 for fleece over T and R |
 | Snap traps with tunnels (or planks and pipe) | 6 | Now | Peanut butter bait. Birds and hedgehogs must not reach them |
-| Slug nematodes | 1 pack covering 40 m² | Order Feb, apply March | Beds 1, 2, 3, 7 and the planters total about 39 m² |
+| Slug nematodes | 1 pack covering 40 m² | Order Feb, apply March | Beds 1–3 and 7, plus the planters, total about 20 m² |
 | Root-fly collars | 20 | April | For the 12 Primo II and 8 Red Kalibo. *Optional* (cut from carpet underlay) |
-| Bird netting and a frame for strawberries | About 2 m × 5 m, canes | May | Bed 3 (1.3 × 4.1 m) |
+| Bird netting and a frame for strawberries | About 1 m × 2 m, canes | May | Bed 5, round the single strawberry |
 | Cloche or shade cloth | 1 | May | Shade cloth only if it turns hot around 30 May. *Optional* |
 
 ## Sowing and growing
