@@ -126,14 +126,14 @@ const DAFFODIL_ROWS: { x: number; y: number; w: number; h: number }[] = [
 /** Daffodil bulbs on each row, every 15 cm. */
 const RING_DOTS: { x: number; y: number }[] = [
   // Round the sweet-pea planter: the two 410 cm sides and the two short ends.
-  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 3.5 })),
-  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 9.5 })),
-  ...[4.6, 5.7, 6.8, 7.9, 9.0].map((y) => ({ x: 2.5, y })),
-  ...[4.6, 5.7, 6.8, 7.9, 9.0].map((y) => ({ x: 44.5, y })),
+  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 5.0 })),
+  ...Array.from({ length: 27 }, (_, i) => ({ x: 2.5 + i * 1.5, y: 11.6 })),
+  ...[6.2, 7.3, 8.4, 9.5, 10.6].map((y) => ({ x: 1.7, y })),
+  ...[6.2, 7.3, 8.4, 9.5, 10.6].map((y) => ({ x: 44.5, y })),
   // Round the peony: bulbs every 15 cm on a 1 m ring.
   ...Array.from({ length: 12 }, (_, i) => {
     const a = (i * 30 * Math.PI) / 180
-    return { x: 6.9 + 5 * Math.cos(a), y: 1.0 + 5 * Math.sin(a) }
+    return { x: 55.5 + 5 * Math.cos(a), y: 27.5 + 5 * Math.sin(a) }
   }),
   // Round planter T.
   ...Array.from({ length: 8 }, (_, i) => ({ x: 12.5 + i * 3, y: 127.5 })),
@@ -312,13 +312,13 @@ export function PlotLayout() {
         </text>
 
         {/* Genista ×2 and hydrangea (1 l pots), west of the planter. */}
-        <circle cx="5" cy="1.7" r="2.2" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <circle cx="9.5" cy="1.7" r="2.2" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="12.6" y="0.8" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
+        <circle cx="4.8" cy="2.0" r="2.0" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <circle cx="9.2" cy="2.0" r="2.0" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <text x="12.8" y="2.8" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
           Genista ×2 (1 l)
         </text>
-        <circle cx="11" cy="14.0" r="2.0" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
-        <text x="14.0" y="14.8" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
+        <circle cx="11" cy="14.4" r="1.9" fill={C.perennials} stroke={C.ink} strokeWidth="0.4" />
+        <text x="14.2" y="15.2" fill={C.ink} fontSize="2.2" textAnchor="start" {...HALO}>
           Hydrangea (1 l)
         </text>
 
