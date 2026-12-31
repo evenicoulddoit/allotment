@@ -62,6 +62,10 @@ interface Bed {
   vertical?: boolean
   /** Override the label size where the bed is tight. */
   fontSize?: number
+  /** Override the label's vertical centre (e.g. when a block sits above it). */
+  labelY?: number
+  /** Override the number badge's y position (clear of an overlapping shape). */
+  badgeY?: number
   /** Short second line under the label. */
   sub?: string
 }
@@ -76,14 +80,21 @@ const BEDS: Bed[] = [
   { n: 2, x: 2.0, y: 4.7, w: 42.2, h: 7.2, fill: C.perennials, label: '' },
   { n: 3, x: 0.4, y: 12.2, w: 45.0, h: 4.2, fill: C.shrubs, label: '' },
   { n: 4, x: 0.4, y: 16.6, w: 18.6, h: 3.4, fill: C.perennials, label: '' },
-  { n: 5, x: 22, y: 25, w: 13, h: 35, fill: C.roots, label: 'Onions and chives', vertical: true },
+  { n: 5, x: 22, y: 25, w: 13, h: 35, fill: C.roots, label: 'Onions & chives', vertical: true, fontSize: 2.6, labelY: 49.5 },
   { n: 6, x: 45, y: 60, w: 13, h: 61, fill: C.roots, label: 'Carrots and beetroot', vertical: true },
-  { n: 7, x: 64, y: 25, w: 13, h: 60, fill: C.summer, label: 'Summer cutting and drying', vertical: true },
+  { n: 7, x: 64, y: 25, w: 13, h: 60, fill: C.summer, label: 'Summer cutting and drying', vertical: true, badgeY: 33.5 },
   { n: 8, x: 64, y: 89, w: 13, h: 32, fill: C.tomatoes, label: 'Tomatoes and peppers', vertical: true, fontSize: 2.8 },
   { n: 9, x: 46, y: 145, w: 31, h: 10, fill: C.herbs, label: 'Herb bed' },
   { n: 10, x: 66, y: 20, w: 11, h: 11, fill: C.grey, label: 'Compost', fontSize: 2.6 },
   { n: 11, x: 3, y: 145, w: 32, h: 10, fill: C.grey, label: 'Work area' },
 ]
+
+/**
+ * The brassica block in the north end of bed 5. The table puts it in bed 5's
+ * ground, so it is drawn as a teal block there rather than as a legend colour
+ * that never appears on the plan.
+ */
+const BRASSICA = { x: 22, y: 25, w: 13, h: 12.5 }
 
 /** Blue dashed outlines: insect mesh or net on hoops. */
 const MESH: { x: number; y: number; w: number; h: number }[] = [
@@ -149,15 +160,15 @@ const RING_DOTS: { x: number; y: number }[] = [
 
 /** The alliums: five round the peony, five in the strip between the south planters. */
 const ALLIUMS: { x: number; y: number }[] = [
-  // Five round the peony: four on the ring, one below it.
+  // Five round the peony: four on a ring between the disc and the daffodils,
+  // one below it.
   ...Array.from({ length: 4 }, (_, i) => {
     const a = (45 + i * 90) * (Math.PI / 180)
-    return { x: 55.5 + 2.8 * Math.cos(a), y: 27.5 + 2.8 * Math.sin(a) }
+    return { x: 55.5 + 3.7 * Math.cos(a), y: 27.5 + 3.7 * Math.sin(a) }
   }),
-  { x: 55.5, y: 31.4 },
-  // The strip between planters T and R (x 33-39, y 130-139): five each side.
-  ...[132, 135, 138].map((y) => ({ x: 34.4, y })),
-  ...[132, 135, 138].map((y) => ({ x: 37.6, y })),
+  { x: 55.5, y: 31.2 },
+  // Five in the gap between planters T and R (x 35.5-45.5): one column.
+  ...[131, 134, 137, 140, 143].map((y) => ({ x: 40.5, y })),
 ]
 
 /** Guard-plant markers, measured from the drawing. */
@@ -167,6 +178,15 @@ const GUARD_COLOURS: Record<string, string> = {
   thyme: '#12857b',
   allium: '#8e44c9',
   mint: '#3563c9',
+}
+
+/** One-letter codes so the guard species are never told apart by colour alone. */
+const GUARD_LETTERS: Record<string, string> = {
+  marigold: 'M',
+  chives: 'C',
+  thyme: 'T',
+  allium: 'A',
+  mint: 'P',
 }
 
 /** Guard-plant markers, at the positions the bible's drawing uses. */
@@ -283,8 +303,26 @@ export function PlotLayout() {
           strokeWidth="0.4"
         />
 
+        {/* Bed rectangles first; their numbers and labels go on a top layer
+            at the end so planters, compost and guard dots never bury them. */}
         {BEDS.map((b) => (
-          <BedShape key={b.n} bed={b} />
+          <BedRect key={b.n} bed={b} />
+        ))}
+
+        {/* The brassica block in the north end of bed 5. */}
+        <rect
+          x={BRASSICA.x}
+          y={BRASSICA.y}
+          width={BRASSICA.w}
+          height={BRASSICA.h}
+          fill={C.brassica}
+          stroke={C.ink}
+          strokeWidth="0.45"
+        />
+
+        {/* Guard-plant markers, under the labels so text stays readable. */}
+        {GUARDS.map((g) => (
+          <GuardDot key={`${g.k}-${g.x}-${g.y}`} x={g.x} y={g.y} k={g.k} />
         ))}
 
         {/* The new planting, drawn in the orientation of your diagram: the
@@ -356,18 +394,7 @@ export function PlotLayout() {
 
         {/* The ten new alliums: 5 at the peony, 5 between T and R. */}
         {ALLIUMS.map((a) => (
-          <circle key={`allium-${a.x}-${a.y}`} cx={a.x} cy={a.y} r="0.9" fill={GUARD_COLOURS.allium} />
-        ))}
-
-        {/* Guard-plant markers. */}
-        {GUARDS.map((g) => (
-          <circle
-            key={`${g.k}-${g.x}-${g.y}`}
-            cx={g.x}
-            cy={g.y}
-            r="0.95"
-            fill={GUARD_COLOURS[g.k]}
-          />
+          <GuardDot key={`allium-${a.x}-${a.y}`} x={a.x} y={a.y} k="allium" />
         ))}
 
         {PLANTERS.map((p) => (
@@ -457,10 +484,26 @@ export function PlotLayout() {
         >
           15.6 m
         </text>
+
+        {/* Top layer: bed numbers and labels, over planters, compost and dots. */}
+        {BEDS.map((b) => (
+          <BedLabel key={b.n} bed={b} />
+        ))}
+        <text
+          x={BRASSICA.x + BRASSICA.w / 2}
+          y={BRASSICA.y + 7.1}
+          fill={C.ink}
+          fontSize="2.4"
+          fontWeight="600"
+          textAnchor="middle"
+          {...HALO}
+        >
+          Brassica
+        </text>
       </svg>
 
       <ul className={styles.key}>
-        <KeySwatch colour={C.wedding} label="Wedding flowers" />
+        <KeySwatch colour={C.wedding} label="Peony (wedding flower)" />
         <KeySwatch colour={C.summer} label="Summer cutting and drying" />
         <KeySwatch colour={C.brassica} label="Brassica block" />
         <KeySwatch colour={C.roots} label="Roots and onions" />
@@ -468,37 +511,62 @@ export function PlotLayout() {
         <KeySwatch colour={C.shrubs} label="Shrubs" />
         <KeySwatch colour={C.tomatoes} label="Fruit, tomatoes, peppers" />
         <KeySwatch colour={C.herbs} label="Herbs and guard strips" />
-        <KeySwatch colour={C.planter} label="Raised planter" ring />
-        <KeySwatch colour={C.path} label="Paths and edge strip" />
+        <KeySwatch colour={C.planter} label="Raised planter" />
+        <KeySwatch colour={C.path} label="Paths (wood chip)" />
         <KeySwatch colour={C.mesh} label="Insect mesh or net on hoops" dash />
-        <DotSwatch colour={C.ring} label="Daffodil row (every 15 cm)" />
-        <DotSwatch colour={GUARD_COLOURS.marigold} label="Marigold" />
-        <DotSwatch colour={GUARD_COLOURS.chives} label="Chives" />
-        <DotSwatch colour={GUARD_COLOURS.thyme} label="Thyme, rosemary, sage" />
-        <DotSwatch colour={GUARD_COLOURS.allium} label="Alliums" />
-        <DotSwatch colour={GUARD_COLOURS.mint} label="Mint in a sunk pot" />
+        <DotSwatch colour={C.ring} label="Daffodil row (spacing schematic)" />
+        <DotSwatch colour={GUARD_COLOURS.marigold} letter="M" label="Marigold" />
+        <DotSwatch colour={GUARD_COLOURS.chives} letter="C" label="Chives" />
+        <DotSwatch colour={GUARD_COLOURS.thyme} letter="T" label="Thyme, rosemary, sage" />
+        <DotSwatch colour={GUARD_COLOURS.allium} letter="A" label="Alliums" />
+        <DotSwatch colour={GUARD_COLOURS.mint} letter="P" label="Mint in a sunk pot" />
       </ul>
     </div>
   )
 }
 
-function BedShape({ bed }: { bed: Bed }) {
-  const cx = bed.x + bed.w / 2
-  const cy = bed.y + bed.h / 2
+/** A guard-plant dot with its one-letter code. */
+function GuardDot({ x, y, k }: { x: number; y: number; k: string }) {
   return (
     <g>
-      <rect
-        x={bed.x}
-        y={bed.y}
-        width={bed.w}
-        height={bed.h}
-        fill={bed.fill}
-        stroke={C.ink}
-        strokeWidth="0.45"
-      />
+      <circle cx={x} cy={y} r="0.95" fill={GUARD_COLOURS[k]} stroke="#fff" strokeWidth="0.25" />
+      <text
+        x={x}
+        y={y + 0.42}
+        fill="#fff"
+        fontSize="1.25"
+        fontWeight="700"
+        textAnchor="middle"
+      >
+        {GUARD_LETTERS[k]}
+      </text>
+    </g>
+  )
+}
+
+/** The bed rectangle only; numbers and labels render on a layer above. */
+function BedRect({ bed }: { bed: Bed }) {
+  return (
+    <rect
+      x={bed.x}
+      y={bed.y}
+      width={bed.w}
+      height={bed.h}
+      fill={bed.fill}
+      stroke={C.ink}
+      strokeWidth="0.45"
+    />
+  )
+}
+
+function BedLabel({ bed }: { bed: Bed }) {
+  const cx = bed.x + bed.w / 2
+  const cy = bed.labelY ?? bed.y + bed.h / 2
+  return (
+    <g>
       <Badge
-        x={bed.h < 5 ? bed.x + bed.w - 2.4 : bed.x + 2.2}
-        y={bed.y + 2.7}
+        x={bed.h < 5 && bed.label ? bed.x + bed.w - 2.4 : bed.x + 2.2}
+        y={bed.badgeY ?? bed.y + 2.7}
         label={String(bed.n)}
         tone="ink"
       />
@@ -563,12 +631,10 @@ function Badge({
 function KeySwatch({
   colour,
   label,
-  ring,
   dash,
 }: {
   colour: string
   label: string
-  ring?: boolean
   dash?: boolean
 }) {
   return (
@@ -576,9 +642,9 @@ function KeySwatch({
       <span
         className={styles.swatch}
         style={{
-          background: ring ? 'transparent' : dash ? 'transparent' : colour,
+          background: dash ? 'transparent' : colour,
           borderColor: colour,
-          borderStyle: dash || ring ? 'dashed' : 'solid',
+          borderStyle: dash ? 'dashed' : 'solid',
         }}
       />
       {label}
@@ -587,10 +653,20 @@ function KeySwatch({
 }
 
 /** A round marker in the key, matching the guard-plant dots on the plan. */
-function DotSwatch({ colour, label }: { colour: string; label: string }) {
+function DotSwatch({
+  colour,
+  label,
+  letter,
+}: {
+  colour: string
+  label: string
+  letter?: string
+}) {
   return (
     <li className={styles.keyItem}>
-      <span className={styles.dot} style={{ background: colour }} />
+      <span className={styles.dot} style={{ background: colour }}>
+        {letter}
+      </span>
       {label}
     </li>
   )

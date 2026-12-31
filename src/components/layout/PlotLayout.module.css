@@ -72,9 +72,15 @@
 
 .dot {
   flex: none;
-  width: 0.6rem;
-  height: 0.6rem;
+  display: grid;
+  place-items: center;
+  width: 0.9rem;
+  height: 0.9rem;
   margin-inline: 0.05rem;
   border-radius: 50%;
   background: var(--muted);
+  color: #fff;
+  font-size: 0.58rem;
+  font-weight: 700;
+  line-height: 1;
 }
