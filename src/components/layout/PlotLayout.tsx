@@ -56,6 +56,7 @@ const C = {
   ring: '#d9a400',
   mesh: '#2d6cc0',
   frame: '#6b7f8c',
+  marker: '#b03466',
   ink: '#16231c',
 }
 
@@ -555,6 +556,7 @@ export function PlotLayout() {
         <KeySwatch colour={C.tomatoes} label="Fruit, tomatoes, peppers" />
         <KeySwatch colour={C.herbs} label="Herbs and guard strips" />
         <KeySwatch colour={C.planter} label="Raised planter" />
+        <DotSwatch colour={C.marker} letter="T" label="Planter T / R (names used in the text)" />
         <KeySwatch colour={C.path} label="Paths (wood chip)" />
         <KeySwatch colour={C.mesh} label="Insect mesh or net on hoops" dash />
         <DotSwatch colour={C.ring} label="Daffodil row (spacing schematic)" />
@@ -656,7 +658,7 @@ function Badge({
 }) {
   return (
     <>
-      <circle cx={x} cy={y} r="2.0" fill={tone === 'ink' ? C.ink : '#b03466'} />
+      <circle cx={x} cy={y} r="2.0" fill={tone === 'ink' ? C.ink : C.marker} />
       <text
         x={x}
         y={y + 0.9}
